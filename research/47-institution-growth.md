@@ -71,4 +71,4 @@ The coordinated rule still completes $1/(4\log 2-\pi^2/6+0.05)$ tasks per round 
 
 Run **python -B research/institution_growth.py**. The program verifies the coefficient ratio against exact waiting probabilities at twenty arguments, solves the discounted equations by bisection and bounds the omitted probability transform by $z^{6001}S(6000)$. It checks selected rates independently against 900 rounds of the expected birth recurrence.
 
-[Research notes](README.md) · [Previous](46-effort-contract.md)
+[Research notes](README.md) · [Previous](46-effort-contract.md) · [Next](48-project-turnover.md)

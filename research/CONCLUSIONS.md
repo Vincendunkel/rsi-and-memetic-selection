@@ -93,6 +93,8 @@ If a challenger can [skip early tests](46-effort-contract.md), paying for a laun
 
 [Groups that reproduce after each completion](47-institution-growth.md) can favor an assignment rule with zero long-run discovery speed on a continuing lineage. With a 5% chance of one extra coordination round, the ranking of expected births reverses near 1.078 successors per completed task. The model assumes unlimited expansion and fresh tasks for each descendant.
 
+With [fixed project slots](48-project-turnover.md), the same two rules exchange their invasion advantage when the stopping probability for an unfinished project crosses about 6.23% per round. The funder reallocates slots to the rules producing completions and discards unfinished tasks. This favors throughput even when abandoned work would block a continuing program.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

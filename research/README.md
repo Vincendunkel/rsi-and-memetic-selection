@@ -17,7 +17,7 @@ A lab can copy a procedure for recording failed experiments without inheriting a
 | What changes when teams share operations? | 36–38. [Networks](36-network-transfer.md), [parallel deadlines](37-archive-budget.md) and [shared trials](38-trial-allocation.md) |
 | How fast can an expanding archive grow? | 39–40. [Waiting times](39-frontier-speed.md) and [independent routes](40-route-diversity.md) |
 | Which routes survive competition? | 41–46. [Incentives](41-route-incentives.md), [coordination](42-route-lottery.md), [entry timing](43-entry-delay.md), [delay tails](44-deadline-tails.md), [launch payments](45-challenge-timing.md) and [hidden effort](46-effort-contract.md) |
-| How do institutions reproduce? | 47. [Growth through completed tasks](47-institution-growth.md) |
+| How do institutions reproduce? | 47–48. [Growth through completed tasks](47-institution-growth.md) and [fixed capacity](48-project-turnover.md) |
 
 The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
@@ -72,6 +72,7 @@ The proposed research-agent experiment and independent replications of the empir
 | When will a lab challenge the incumbent? | [45. Private timing and launch payments](45-challenge-timing.md) |
 | Can a launch bonus discourage early trials? | [46. Hidden effort and early rewards](46-effort-contract.md) |
 | Can a slower institution spread faster? | [47. Reproduction on completion](47-institution-growth.md) |
+| Can turnover reverse selection under fixed capacity? | [48. Project turnover](48-project-turnover.md) |
 
 ## Three different thresholds
 
@@ -131,6 +132,7 @@ python deadline_tails.py
 python challenge_timing.py
 python effort_contract.py
 python institution_growth.py
+python project_turnover.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -174,5 +176,6 @@ python institution_growth.py
 - [challenge_timing.py](challenge_timing.py) checks [privately chosen deadlines and payments](challenge_timing_results.csv) under a head-to-head contest.
 - [effort_contract.py](effort_contract.py) checks [payoffs for early trials and skipped tests](effort_contract_results.csv) under three contracts.
 - [institution_growth.py](institution_growth.py) compares [institutional growth rates](institution_growth_results.csv) with the expected birth recurrence.
+- [project_turnover.py](project_turnover.py) checks [stationary output and invasion factors](project_turnover_results.csv) against perturbed funding flows.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).
