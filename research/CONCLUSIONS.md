@@ -1,6 +1,6 @@
 # What can we conclude so far?
 
-**Competition can spread a research procedure without any agent wanting to improve itself. Whether that procedure makes future improvements easier is a separate, measurable question.** The models give conditions for these processes to reinforce one another. The experiments so far test the transmission of simple rules. They do not establish autonomous recursive improvement in AI research.
+**Competition can spread a research procedure without any agent wanting to improve itself. Whether that procedure makes future improvements easier is a separate, measurable question.** The models give conditions for these processes to reinforce one another. The experiments so far test how simple rules spread and how small programs modify their own sets of operations. They do not establish autonomous recursive improvement in AI research.
 
 [Main essay](../README.md) · [All research chapters](README.md) · [Reproduction script](../reproduce.py)
 
@@ -43,7 +43,7 @@ These are paired synthetic studies of Boolean classifiers. The endpoint is exact
 
 ## How institutions affect survival
 
-The last three chapters use the learner results as inputs to hypothetical funding rules. Shared changes across labs favor policies that avoid severe losses in bad rounds. A small population can still lose a policy with a long-run growth advantage. If funders see one trial per project, even the direction of selection can differ from the prediction using underlying success rates. The fallback after everyone fails can favor an incumbent even when both policies are equally good. [Shared shocks](21-shared-shocks.md) · [Finite populations](22-fixation.md) · [Noisy evaluation](23-noisy-funding.md)
+Chapters 21–23 use the learner results as inputs to hypothetical funding rules. Shared changes across labs favor policies that avoid severe losses in bad rounds. A small population can still lose a policy with a long-run growth advantage. If funders see one trial per project, even the direction of selection can differ from the prediction using underlying success rates. The fallback after everyone fails can favor an incumbent even when both policies are equally good. [Shared shocks](21-shared-shocks.md) · [Finite populations](22-fixation.md) · [Noisy evaluation](23-noisy-funding.md)
 
 ## What happened when a program edited its own operations?
 
@@ -51,7 +51,7 @@ In a [finite editing experiment](24-editors.md), keeping a successful revision i
 
 The [old-versus-new actor comparison](26-counterfactual.md) found that a revised editor could be better at its own next step while doing slightly worse on other targets. At the same three-proposal budget the mean advantage on a copy of the revised editor was +1.782 percentage points. On targets different from both versions the contrast was −0.222 points. Restricting the sample to successful second rounds changed that latter estimate to +0.200 points.
 
-A [one-step theorem](27-menu-drift.md) explains the average decline for any finite repertoire smaller than the available action set. It requires uniform random mappings, independent uniform source and target editors, strictly ordered branch values and greedy replacement. Useful menus enable more self-edits, which also exposes them more often to losing a useful operation. Those assumptions can fail after the first step.
+A [one-step theorem](27-menu-drift.md) explains the average decline for any finite repertoire smaller than the available action set. It requires uniform random mappings, independent uniform source and target editors, strictly ordered branch values and greedy replacement. Editors with useful operations can accept more self-edits. Those changes also put useful operations at greater risk of replacement. Those assumptions can fail after the first step.
 
 ## What would change the central conclusion?
 

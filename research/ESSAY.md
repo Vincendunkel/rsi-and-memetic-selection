@@ -66,4 +66,8 @@ The [feedback theorem](09-feedback.md) shows that $\mathcal R>1$ exactly when th
 
 The most informative intervention may therefore be an interruption. Take away the inherited records, the procedure, or the permission to revise it, one at a time. Which removal makes the next generation lose its advantage?
 
-*All examples are theoretical. The accompanying [research notes and verification scripts](README.md) give assumptions, derivations and numerical checks. No agent experiment is reported.*
+## What has been tested since this essay?
+
+The [two-generation learning experiment](16-relay-experiment.md) tests whether a retry rule survives transfer through examples. The [paired editor experiment](26-counterfactual.md) asks a different question. Would the original editor have made the same next improvement? A revised program performed better on its own next step while doing slightly worse on other editors. The [one-step theorem](27-menu-drift.md) gives conditions for a decrease in average gains on independent targets.
+
+These tests use small finite program families with fixed scoring rules. The proposed experiment with research agents remains open. See the [conclusions](CONCLUSIONS.md) for the evidence and limits of each claim.
