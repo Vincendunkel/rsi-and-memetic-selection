@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.12*
+*Vincendunkel · 1 January 2027 · Research essay, v0.13*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -51,13 +51,19 @@ Even if one student carries almost no information about a distant teacher, a who
 
 With a fixed project budget, agreement between current projects can give a misleading impression of historical memory. In a [64-project example](research/12-finite-memory.md), concentrating teaching in a single project raises agreement while lowering the accuracy of guesses about the original teacher.
 
-In the [synthetic relay study](research/16-relay-experiment.md), a student learned a retry rule and taught a second student using fresh contexts. With 24 examples per transfer, the second student recovered the exact rule in 58.50% of runs. Shuffling the original decisions across examples cut that figure to 0.88%. An arbitrary convention about the order of checks could disappear while the rule survived. The study separates these two channels by design.
+### What the synthetic experiments show
 
-The same convention can matter when the teacher can stop early. In a [follow-up with a query budget](research/17-stopping.md), changing the inspection order changed how many examples fit. Exact recovery after two transfers rose from 9.86% to 21.95%. When both orders had to deliver the same number of examples, every pair of fitted programs agreed.
+A small Boolean classifier learns a retry rule from examples and then teaches a second classifier. Exact recovery means the second student matches the founder on all 256 possible inputs. The experiments vary what gets passed on and how much teaching costs. Each comparison below is made within a study.
 
-A convention can also outlast the conditions that made it useful. When the two relevant input frequencies swapped, [changing the inherited order](research/18-environment.md) improved second-generation recovery by 8.19 percentage points. The decision rule and the overall frequency of retry stayed the same.
+| Intervention | Result |
+|---|---|
+| [Shuffle the teacher's decisions across contexts](research/16-relay-experiment.md) | With 24 examples per transfer, exact recovery fell from 58.50% to 0.88%. |
+| [Change which check runs first](research/17-stopping.md) | Under a query budget, recovery rose from 9.86% to 21.95%. At fixed sample size the two orders produced identical programs. |
+| [Swap the frequencies of two inputs](research/18-environment.md) | Reversing the inherited order gained 8.19 percentage points after the shift. The correct rule stayed the same. |
+| [Give the student a record already used for diagnosis](research/19-validation.md) | Recovery gained 1.18 points over discarding the record after choosing an order. |
+| [Compare that diagnostic with a fresh record](research/20-record-value.md) | At matched sample size the difference was only −0.012 points. Reuse led by 1.14 points when the teacher could spend the saved queries on more examples. |
 
-A teacher can use a local example to decide whether to switch orders and then pass it to a student. In a [fresh comparison of six policies](research/19-validation.md), reusing that example improved exact recovery by 1.18 percentage points over discarding it after the decision. Both policies paid for the same two queries.
+The last two studies show why the comparator matters. An example can be valuable because the teacher has already paid for it. A comparison with omission alone cannot establish that the example carries unusually useful information.
 
 ## 3. Who decides what gets another generation?
 
@@ -167,7 +173,7 @@ One way to find out is to interrupt the process. Remove the inherited failure re
 
 The [teacher allocation study](research/13-allocation.md) compares two ways to spend the same budget. It gives a case where the allocation with the lowest mean squared error for a linear predictor differs from the one that most often identifies the founder correctly.
 
-The [mathematical companion](research/ESSAY.md) explains why a method can spread while research ability stalls. The [research notes](research/README.md) give proofs, model assumptions, figures and a proposed experiment. The scripts check theoretical calculations and reproduce the synthetic learning study.
+The [mathematical companion](research/ESSAY.md) explains why a method can spread while research ability stalls. The [research notes](research/README.md) give proofs, model assumptions, figures and a proposed experiment. The scripts check theoretical calculations and reproduce the synthetic learning studies.
 
 From the repository root, run the following commands with Python and NumPy installed.
 
@@ -185,6 +191,7 @@ python research/relay_experiment.py
 python research/stopping.py
 python research/environment.py
 python research/validation.py
+python research/record_value.py
 ~~~
 
 To regenerate the figures, install Matplotlib and run verify.py, thresholds.py, finite_memory.py and validation.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.

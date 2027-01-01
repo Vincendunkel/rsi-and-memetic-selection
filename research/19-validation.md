@@ -72,7 +72,7 @@ The two fixed diagnostic controls provide another decomposition. Starting from f
 
 The diagnostic is also an example of the method in use. A teaching system that omits diagnostic records can pay for information twice, once to select its own procedure and again to train its successor. Here a single record contributes most of the net gain along the pilot-to-reuse comparison.
 
-The experiment does not show that diagnostic records are unusually informative. A new ordinary example at the same marginal cost might do equally well. To distinguish record content from quantity, a subsequent test should compare the retained record with a fresh example and with a label-permuted control, explicitly charging any additional queries.
+The experiment does not show that diagnostic records are unusually informative. A new ordinary example at the same marginal cost might do equally well. [Chapter 20](20-record-value.md) compares the retained record with a fresh example and with a label-permuted control, explicitly charging additional queries.
 
 ## 5. Reproduction
 
@@ -83,4 +83,4 @@ python -B research/validation.py --write --plot
 
 [Code](validation.py) · [All 45 rows](validation_results.csv) · [Research notes](README.md) · [Previous](18-environment.md)
 
-The first command prints policy means and paired contrasts. The second regenerates the table and figure with NumPy and Matplotlib. A blank reference denotes a policy mean. Contrast rows subtract the named reference. Checks enforce one extra record for reuse at each order and agreement of the two additive decompositions within every block.
+The first command prints policy means and paired contrasts. The second regenerates the table and figure with NumPy and Matplotlib. A blank reference denotes a policy mean. Contrast rows subtract the named reference. Checks enforce one extra record for reuse at each order and agreement of the two additive decompositions within every block. · [Next](20-record-value.md)
