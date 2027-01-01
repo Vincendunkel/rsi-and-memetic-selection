@@ -66,4 +66,4 @@ The similarity between these fractions and the starting C share does not establi
 
 Run **python -B research/finite_institutions.py**. Seeds are set separately by slot count and initialization. Checks cover stationary completion shares, the absorbing boundaries, conservation of the number of runs and a two-slot case with known one-step probabilities. Eliminating absorbed runs from further simulation is exact for the recorded rule counts.
 
-[Research notes](README.md) · [Previous](51-institution-stability.md)
+[Research notes](README.md) · [Previous](51-institution-stability.md) · [Next](53-procedure-feedback.md)

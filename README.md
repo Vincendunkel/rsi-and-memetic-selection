@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.46*
+*Vincendunkel · 1 January 2027 · Research essay, v0.47*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -129,6 +129,12 @@ An institution can [open a second route after repeated failures](research/43-ent
 Imagine that a lab can found new groups as soon as it finishes a project. [A rule that produces many early finishers](research/47-institution-growth.md) can spread faster even if some of its projects remain stuck for so long that a continuing lineage has zero long-run speed. With [a fixed number of slots](research/48-project-turnover.md), the ranking can depend on how often a funder stops unfinished projects.
 
 If the task is mandatory, a new team may [inherit the same obstacle](research/49-mandatory-tasks.md). In a [model of competing institutions](research/50-institution-mix.md), a rule can earn credit for finishing an approach selected under another rule. Tracking who chose the approach, who inherited it and who received the credit would help distinguish institutional success from the quality of the original method.
+
+In one example the [mixed population returns toward equilibrium](research/51-institution-stability.md) so slowly that a small disturbance can take millions of rounds to halve. With [64 project slots](research/52-finite-institutions.md), all 4,096 runs initialized from the stationary distribution lost one of the rules within 1,024 rounds. A stable mix in a large-population calculation offers little protection against random loss on this scale.
+
+### Can a method change how it is selected?
+
+Suppose successful teams leave instructions that reduce the time required to start the next project. Faster starts lead to earlier completions, which win more funding and produce more instructions. In a [model of reusable procedures](research/53-procedure-feedback.md), this feedback can make either of two institutions resistant to a small number of entrants. Testing the mechanism would require tracking who used the records and how much setup time they saved.
 
 ## 4. A model of selection in one research cycle
 
