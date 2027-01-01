@@ -90,4 +90,4 @@ For $M=2$ this is a straight line. The intercept gives first-round success and t
 
 The [verification program](renewal_selection.py) reads [enumerated founder counts](lineage_drift_results.csv) for every capacity through eight labels. It solves the scalar equation by bisection and checks every finite-reward result by iterating the full class distribution. Run **python -B research/renewal_selection.py** from the repository root.
 
-[Research notes](README.md) · [Previous](31-repeat-funding.md)
+[Research notes](README.md) · [Previous](31-repeat-funding.md) · [Next](33-horizontal-transfer.md)
