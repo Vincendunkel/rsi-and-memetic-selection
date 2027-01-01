@@ -75,4 +75,4 @@ A study could randomize whether incoming groups inherit the prior assignment or 
 
 For uninterrupted survival $S(t)=E[(1-p)^t]$, $M(r)=\sum_{t\ge0}S(t)(1-r)^t$ and $Q(r)=\sum_{t\ge0}(S(t)-S(t+1))(1-r)^t$. Run **python -B research/mandatory_tasks.py**. The program bounds the omitted occupancy tail in the grid, checks all full-redraw rows against Chapter 48 and independently solves the setup and research state equations for 48 finite mixtures of parameters over four possible success probabilities.
 
-[Research notes](README.md) · [Previous](48-project-turnover.md)
+[Research notes](README.md) · [Previous](48-project-turnover.md) · [Next](50-institution-mix.md)

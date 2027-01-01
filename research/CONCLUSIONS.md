@@ -97,6 +97,8 @@ With [fixed project slots](48-project-turnover.md), the same two rules exchange 
 
 When tasks are [mandatory after a handoff](49-mandatory-tasks.md), replacing a team can leave its underlying difficulty intact. At 10% turnover, coordinated assignments complete more mandatory tasks when half the replacements preserve their predecessors’ configurations. Independent choice wins if every replacement redraws all difficulties. These comparisons hold the assignment rule fixed within a task.
 
+When institutions [inherit one another’s unresolved approaches](50-institution-mix.md), either rule can grow when rare in the same environment. A selected example has a unique interior stationary mix with 58.69% of new starts coordinated. The invasion advantages are below one part per million. Stability and survival in a finite population remain separate questions.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

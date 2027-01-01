@@ -17,7 +17,7 @@ A lab can copy a procedure for recording failed experiments without inheriting a
 | What changes when teams share operations? | 36–38. [Networks](36-network-transfer.md), [parallel deadlines](37-archive-budget.md) and [shared trials](38-trial-allocation.md) |
 | How fast can an expanding archive grow? | 39–40. [Waiting times](39-frontier-speed.md) and [independent routes](40-route-diversity.md) |
 | Which routes survive competition? | 41–46. [Incentives](41-route-incentives.md), [coordination](42-route-lottery.md), [entry timing](43-entry-delay.md), [delay tails](44-deadline-tails.md), [launch payments](45-challenge-timing.md) and [hidden effort](46-effort-contract.md) |
-| How do institutions reproduce? | 47–49. [Growth](47-institution-growth.md), [fixed capacity](48-project-turnover.md) and [mandatory tasks](49-mandatory-tasks.md) |
+| How do institutions reproduce? | 47–50. [Growth](47-institution-growth.md), [fixed capacity](48-project-turnover.md), [mandatory tasks](49-mandatory-tasks.md) and [mixed institutions](50-institution-mix.md) |
 
 The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
@@ -74,6 +74,7 @@ The proposed research-agent experiment and independent replications of the empir
 | Can a slower institution spread faster? | [47. Reproduction on completion](47-institution-growth.md) |
 | Can turnover reverse selection under fixed capacity? | [48. Project turnover](48-project-turnover.md) |
 | Does a new team bring a new approach? | [49. Mandatory tasks and inherited methods](49-mandatory-tasks.md) |
+| Can either institution grow when rare? | [50. Inherited approaches and mixed institutions](50-institution-mix.md) |
 
 ## Three different thresholds
 
@@ -135,6 +136,7 @@ python effort_contract.py
 python institution_growth.py
 python project_turnover.py
 python mandatory_tasks.py
+python institution_mix.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -180,5 +182,6 @@ python mandatory_tasks.py
 - [institution_growth.py](institution_growth.py) compares [institutional growth rates](institution_growth_results.csv) with the expected birth recurrence.
 - [project_turnover.py](project_turnover.py) checks [stationary output and invasion factors](project_turnover_results.csv) against perturbed funding flows.
 - [mandatory_tasks.py](mandatory_tasks.py) checks [handoff policies](mandatory_tasks_results.csv) against separate equations for setup and research.
+- [institution_mix.py](institution_mix.py) bounds [stationary completion differences](institution_mix_results.csv) and locates an interior mixture.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).
