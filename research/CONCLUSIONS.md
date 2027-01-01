@@ -95,6 +95,8 @@ If a challenger can [skip early tests](46-effort-contract.md), paying for a laun
 
 With [fixed project slots](48-project-turnover.md), the same two rules exchange their invasion advantage when the stopping probability for an unfinished project crosses about 6.23% per round. The funder reallocates slots to the rules producing completions and discards unfinished tasks. This favors throughput even when abandoned work would block a continuing program.
 
+When tasks are [mandatory after a handoff](49-mandatory-tasks.md), replacing a team can leave its underlying difficulty intact. At 10% turnover, coordinated assignments complete more mandatory tasks when half the replacements preserve their predecessors’ configurations. Independent choice wins if every replacement redraws all difficulties. These comparisons hold the assignment rule fixed within a task.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

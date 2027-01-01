@@ -61,4 +61,4 @@ A stopped task disappears from this funder's queue. If its solution is a prerequ
 
 Run **python -B research/project_turnover.py**. The program sums the first 6,000 age classes with a geometric bound on omitted occupancy. It checks the stationary flow identities, compares the linearization with small positive entrant masses and brackets the threshold. The numerical rates use the same underlying task distributions as Chapter 47.
 
-[Research notes](README.md) · [Previous](47-institution-growth.md)
+[Research notes](README.md) · [Previous](47-institution-growth.md) · [Next](49-mandatory-tasks.md)
