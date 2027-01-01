@@ -47,7 +47,7 @@ The last three chapters use the learner results as inputs to hypothetical fundin
 
 ## What happened when a program edited its own operations?
 
-In a [finite editing experiment](24-editors.md), keeping a successful revision increased ordinary repair performance. Across all 14,400 starting configurations, including unchanged editors, average repair success rose from 50.00% to 61.85%. The average improvement these programs delivered to other editors fell slightly, from 11.85 to 11.68 percentage points. The software tested a fixed repertoire of changes with an exact evaluator.
+In a [finite editing experiment](24-editors.md), keeping a successful revision increased ordinary repair performance. Across all 14,400 starting configurations, including unchanged editors, average repair success rose from 50.00% to 61.85%. The average improvement these programs delivered to other editors fell slightly, from 11.85 to 11.68 percentage points. The software tested a fixed repertoire of changes with an exact evaluator. [Protecting the operation that proposed a change](25-preservation.md) improved first-round gains on other editors at a cost to ordinary repair. The advantage narrowed over repeated rounds, and all four policies eventually stopped.
 
 ## What would change the central conclusion?
 

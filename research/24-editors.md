@@ -89,6 +89,6 @@ python -B research/editors.py --write
 
 The first command prints six summaries and two examples. The second regenerates the CSV. The script independently checks proposal scores by executing the repair routine, counts accepted and rolled-back cases, verifies the conditional one-third identity and tests the two interface controls. The CSV uses probability units for gains and their differences.
 
-This experiment edits a small list inside a fixed algorithm. It cannot establish that agents autonomously invent editing procedures or that the long-run feedback threshold in [Chapter 9](09-feedback.md) has been crossed. The relevant next comparison is between changes that preserve the operation responsible for an improvement and changes that discard it, charging both for the capacity they use.
+This experiment edits a small list inside a fixed algorithm. It cannot establish that agents autonomously invent editing procedures or that the long-run feedback threshold in [Chapter 9](09-feedback.md) has been crossed. [Chapter 25](25-preservation.md) compares preserving and discarding the operation responsible for a change under the same capacity constraint.
 
-[Research notes](README.md) · [Previous](23-noisy-funding.md)
+[Research notes](README.md) · [Previous](23-noisy-funding.md) · [Next](25-preservation.md)
