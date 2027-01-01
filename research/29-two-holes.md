@@ -81,4 +81,4 @@ $$
 
 The check compares every directed count against direct enumeration through eight actions. Larger rows use the formula and verify the balances. Run **python -B research/two_holes.py** from the repository root. The remaining open family for repeated rounds has $2\le k\le n-3$.
 
-[Research notes](README.md) · [Previous](28-lineage-drift.md)
+[Research notes](README.md) · [Previous](28-lineage-drift.md) · [Next](30-success-funding.md)
