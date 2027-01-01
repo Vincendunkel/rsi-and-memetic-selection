@@ -55,6 +55,8 @@ A [one-step theorem](27-menu-drift.md) explains the average decline for any fini
 
 [Rewarding self-edits](30-success-funding.md) can make the funded population improve even when successful lineages lose general editing ability on average. With six actions and four enabled, a fourfold reward restores the starting menu distribution after one round. Above that threshold the population gains. With only one action enabled, even exclusive funding of successes leaves a loss. These are model results, with no estimate yet for real institutions.
 
+The first-round funding threshold can fail [in the next generation](31-repeat-funding.md). With two actions missing and equally spaced repair values, even allocating every second-round opportunity to repeat winners leaves a loss after the first payment restored the menu distribution. Starting at ten actions, different repair values can reverse that conclusion. Restoring proposal frequencies leaves the inherited history of the editors intact.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

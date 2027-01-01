@@ -4,7 +4,7 @@
 
 A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
 
-Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. Chapters 21–23 apply selection models to the Chapter 19 outcomes. Chapters 24–26 implement nested editing, operation preservation and paired comparisons in a finite program family. [Chapter 27](27-menu-drift.md) proves a one-step result for arbitrary finite repertoire size. [Chapter 28](28-lineage-drift.md) studies the same interface over multiple rounds. [Chapter 29](29-two-holes.md) solves both rounds when two actions are missing. [Chapter 30](30-success-funding.md) brings funding back into the editing model. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
+Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. Chapters 21–23 apply selection models to the Chapter 19 outcomes. Chapters 24–26 implement nested editing, operation preservation and paired comparisons in a finite program family. [Chapter 27](27-menu-drift.md) proves a one-step result for arbitrary finite repertoire size. [Chapter 28](28-lineage-drift.md) studies the same interface over multiple rounds. [Chapter 29](29-two-holes.md) solves both rounds when two actions are missing. [Chapter 30](30-success-funding.md) brings funding back into the editing model. [Chapter 31](31-repeat-funding.md) follows the same funded lineages into a second round. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
 ## Reading guide
 
@@ -40,6 +40,7 @@ Chapters 1–15 develop mathematical models with illustrative parameters. Chapte
 | Does the decline persist along a fixed lineage? | [28. Repeated self-edits and population ordering](28-lineage-drift.md) |
 | Can nearly complete editors keep improving? | [29. Two missing actions](29-two-holes.md) |
 | Can rewards for self-editing reverse the population loss? | [30. Funding successful edits](30-success-funding.md) |
+| Does the same reward work twice? | [31. Repeat winners](31-repeat-funding.md) |
 
 ## Three different thresholds
 
@@ -82,6 +83,7 @@ python menu_drift.py
 python lineage_drift.py
 python two_holes.py
 python success_funding.py
+python repeat_funding.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -108,5 +110,6 @@ python success_funding.py
 - [lineage_drift.py](lineage_drift.py) checks [84 round comparisons](lineage_drift_results.csv) through eight branches using integer transport and direct enumeration.
 - [two_holes.py](two_holes.py) checks each directed transition against enumeration and reports [second-round probabilities](two_holes_results.csv).
 - [success_funding.py](success_funding.py) computes [funding thresholds](success_funding_results.csv) and checks threefold funding by enumeration.
+- [repeat_funding.py](repeat_funding.py) checks [two-round funding outcomes](repeat_funding_results.csv) under inherited interfaces.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

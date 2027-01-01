@@ -82,4 +82,4 @@ At six actions and three enabled, changing to geometric weights moves the tie fr
 
 A useful empirical check is to report two estimates side by side. First, compare each successful editor with its own archived predecessor on the same unfamiliar targets. Second, compare the funded descendants with the original population. Multiply the paired change by the original success rate to recover the change under equal funding, since unsuccessful editors stayed fixed. Subtract this weighted change from the population contrast to isolate the effect of reallocating opportunities at fixed cost. These model multipliers are illustrative and have no calibration to real funding decisions.
 
-[Research notes](README.md) · [Previous](29-two-holes.md)
+[Research notes](README.md) · [Previous](29-two-holes.md) · [Next](31-repeat-funding.md)
