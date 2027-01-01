@@ -80,4 +80,4 @@ For four labs the private premiums in order are $0,11/576,11/288,29/480$. Reduci
 
 Run **python -B research/route_incentives.py**. The script evaluates the integral by expanding the polynomial and independently calculates both prize shares by summing over successful rival counts. It verifies the crowding inequality, the crossover and the four-lab equilibrium examples. The assumed payoff horizon, difficulty distribution and cost of independence are illustrative.
 
-[Research notes](README.md) · [Previous](40-route-diversity.md)
+[Research notes](README.md) · [Previous](40-route-diversity.md) · [Next](42-route-lottery.md)

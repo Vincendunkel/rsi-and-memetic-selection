@@ -16,7 +16,7 @@ A lab can copy a procedure for recording failed experiments without inheriting a
 | Can one stalled editor restart another? | 33–35. [Horizontal transfer](33-horizontal-transfer.md), [donor choice](34-donor-choice.md) and [finite budgets](35-donor-policy.md) |
 | What changes when teams share operations? | 36–38. [Networks](36-network-transfer.md), [parallel deadlines](37-archive-budget.md) and [shared trials](38-trial-allocation.md) |
 | How fast can an expanding archive grow? | 39–40. [Waiting times](39-frontier-speed.md) and [independent routes](40-route-diversity.md) |
-| Which routes survive competition? | 41. [Entry incentives](41-route-incentives.md) |
+| Which routes survive competition? | 41–42. [Entry incentives](41-route-incentives.md) and [coordination](42-route-lottery.md) |
 
 The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
@@ -65,6 +65,7 @@ The proposed research-agent experiment and independent replications of the empir
 | Can unlimited discovery have zero speed? | [39. Retention, retries and changing approaches](39-frontier-speed.md) |
 | How many independent routes sustain discovery? | [40. Shared prerequisites and route diversity](40-route-diversity.md) |
 | When does competition eliminate the last independent route? | [41. Entry incentives](41-route-incentives.md) |
+| Can equal entry rates give different discovery speeds? | [42. Coordinated and independent entry](42-route-lottery.md) |
 
 ## Three different thresholds
 
@@ -80,7 +81,7 @@ The four panels illustrate separate models from Chapters 1, 3 and 5. In panel C,
 
 ## Reproduction
 
-From the repository root run **python -B reproduce.py** to execute the suite and compare CSV output with the published tables. For individual checks, run the commands below from this directory with Python and NumPy. Matplotlib is required only for the optional --plot argument to the first two scripts, finite_memory.py and validation.py.
+From the repository root run **python -B reproduce.py** to execute the suite and compare CSV output with the published tables. For individual checks, run the commands below from this directory with Python and NumPy. Matplotlib is required only for the optional --plot argument to the first two scripts, finite_memory.py, validation.py and route_lottery.py.
 
 ~~~sh
 python verify.py
@@ -118,6 +119,7 @@ python trial_allocation.py
 python frontier_speed.py
 python route_diversity.py
 python route_incentives.py
+python route_lottery.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -155,5 +157,6 @@ python route_incentives.py
 - [frontier_speed.py](frontier_speed.py) checks [waiting times and long-run discovery rates](frontier_speed_results.csv) under persistent difficulty.
 - [route_diversity.py](route_diversity.py) compares [160 matched allocations and waiting horizons](route_diversity_results.csv) with shared and private prerequisites.
 - [route_incentives.py](route_incentives.py) compares [private and collective entry payoffs](route_incentives_results.csv) by two exact calculations.
+- [route_lottery.py](route_lottery.py) compares [equilibrium waiting tails](route_lottery_results.csv) and draws the [delay figure](route_lottery.png).
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

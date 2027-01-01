@@ -79,6 +79,8 @@ With a [single trial budget across teams](38-trial-allocation.md), an intermedia
 
 [Prize competition](41-route-incentives.md) can eliminate independent routes. In a four-lab example the first departure raises expected private winnings by 6.04% of the prize and group success by 7.5 percentage points. At a cost of 7%, all labs prefer the incumbent and long-run discovery speed is zero. For six or more labs, the immediate private premium exceeds the first-round group benefit under this prize rule.
 
+[Coordinating which labs explore](42-route-lottery.md) matters even at the same average entry cost. In a four-lab game each lab explores half the time under two equilibria. Assigning exactly two entrants sustains about 0.887 levels per round. Independent fair coins leave one task in sixteen with no entrant. Those tasks eventually occupy almost all elapsed time under the persistent-difficulty assumption.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

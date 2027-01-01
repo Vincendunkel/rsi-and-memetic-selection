@@ -13,7 +13,8 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parent
 NOTES = ROOT / "research"
 PLOTS = {"verify": "dynamics", "thresholds": "thresholds",
-         "finite_memory": "finite_memory", "validation": "validation"}
+         "finite_memory": "finite_memory", "validation": "validation",
+         "route_lottery": "route_lottery"}
 
 
 def check_documents():
