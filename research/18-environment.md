@@ -60,7 +60,7 @@ $$
 \frac{-\hat\Delta_1 d_{i0}+\hat\Delta_0 d_{i1}}{(\hat\Delta_1-\hat\Delta_0)^2}
 $$
 
-by the square root of the number of blocks. This uses both outcomes from each block and keeps their covariance. The threshold compares only two fixed policies. A policy that reads local evidence can outperform both in some mixtures. That possibility requires a separate comparison on independent runs.
+by the square root of the number of blocks. This uses both outcomes from each block and keeps their covariance. The threshold compares only two fixed policies. [Chapter 19](19-validation.md) keeps this mixture for an independent comparison and reports a revised crossing estimate of 50.02%. A policy that reads local evidence can outperform both in some mixtures. That possibility requires a separate comparison on independent runs.
 
 ## 5. Scope and reproduction
 
@@ -75,4 +75,4 @@ python -B research/environment.py --write
 
 The first command prints the CSV to standard output and the break-even estimate to standard error. The second also regenerates the checked-in table. Seed 18035 and the block index determine independent random streams. The code verifies the one-context switching rule on all relevant pairs and input patterns, checks the environment swap and verifies that each teaching stream stops at the longest affordable prefix. Reported uncertainty describes Monte Carlo variation in this model.
 
-[Research notes](README.md) · [Previous](17-stopping.md)
+[Research notes](README.md) · [Previous](17-stopping.md) · [Next](19-validation.md)

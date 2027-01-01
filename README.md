@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.11*
+*Vincendunkel · 1 January 2027 · Research essay, v0.12*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -56,6 +56,8 @@ In the [synthetic relay study](research/16-relay-experiment.md), a student learn
 The same convention can matter when the teacher can stop early. In a [follow-up with a query budget](research/17-stopping.md), changing the inspection order changed how many examples fit. Exact recovery after two transfers rose from 9.86% to 21.95%. When both orders had to deliver the same number of examples, every pair of fitted programs agreed.
 
 A convention can also outlast the conditions that made it useful. When the two relevant input frequencies swapped, [changing the inherited order](research/18-environment.md) improved second-generation recovery by 8.19 percentage points. The decision rule and the overall frequency of retry stayed the same.
+
+A teacher can use a local example to decide whether to switch orders and then pass it to a student. In a [fresh comparison of six policies](research/19-validation.md), reusing that example improved exact recovery by 1.18 percentage points over discarding it after the decision. Both policies paid for the same two queries.
 
 ## 3. Who decides what gets another generation?
 
@@ -182,8 +184,9 @@ python research/scale.py
 python research/relay_experiment.py
 python research/stopping.py
 python research/environment.py
+python research/validation.py
 ~~~
 
-To regenerate the figures, install Matplotlib and run verify.py, thresholds.py and finite_memory.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
+To regenerate the figures, install Matplotlib and run verify.py, thresholds.py, finite_memory.py and validation.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
 
 *Discussion welcome. Which research routines have you seen spread even as their users became worse at improving unfamiliar systems?*

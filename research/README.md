@@ -4,7 +4,7 @@
 
 A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
 
-Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–18 report paired learning experiments with small Boolean classifiers. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
+Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–19 report paired learning experiments with small Boolean classifiers. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
 ## Reading guide
 
@@ -28,6 +28,7 @@ Chapters 1–15 develop mathematical models with illustrative parameters. Chapte
 | Can a learner recover the rule but lose its order? | [16. A two-generation Boolean learning experiment](16-relay-experiment.md) |
 | When does the order of checks become useful? | [17. Early stopping and teaching budgets](17-stopping.md) |
 | When should a student abandon an inherited order? | [18. Environmental change and the cost of local evidence](18-environment.md) |
+| Can the same diagnostic also teach a student? | [19. Reuse under environmental uncertainty](19-validation.md) |
 
 ## Three different thresholds
 
@@ -43,7 +44,7 @@ The four panels illustrate separate models from Chapters 1, 3 and 5. In panel C,
 
 ## Reproduction
 
-Run from this directory with Python and NumPy. Matplotlib is required only for the optional --plot argument to the first two scripts and finite_memory.py.
+Run from this directory with Python and NumPy. Matplotlib is required only for the optional --plot argument to the first two scripts, finite_memory.py and validation.py.
 
 ~~~sh
 python verify.py
@@ -58,6 +59,7 @@ python scale.py
 python relay_experiment.py
 python stopping.py
 python environment.py
+python validation.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -72,5 +74,6 @@ python environment.py
 - [relay_experiment.py](relay_experiment.py) trains small truth-table classifiers under four paired conditions. The [aggregate CSV](relay_results.csv) records 24 condition summaries.
 - [stopping.py](stopping.py) compares four teaching schedules and fixed-count controls in 4,096 paired populations. See the [query-budget results](stopping_results.csv).
 - [environment.py](environment.py) runs 8,192 paired blocks under stable and reversed input frequencies. See the [policy comparisons](environment_results.csv).
+- [validation.py](validation.py) compares six policies on 32,768 fresh blocks at the mixture chosen from Chapter 18. See the [validation results](validation_results.csv).
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).
