@@ -69,4 +69,4 @@ The script caps $J$ at 1, 2, 4 and successive powers of two through 128. Every c
 
 Run **python -B research/deadline_tails.py**. For each lottery component the program checks the switch probability, conditional mean, recovery of the planned distribution and the unresolved probability at every round in the observation window. The last CSV column gives the lower bound $E[\log(1+D)]/m$ on expected research time.
 
-[Research notes](README.md) · [Previous](43-entry-delay.md)
+[Research notes](README.md) · [Previous](43-entry-delay.md) · [Next](45-challenge-timing.md)

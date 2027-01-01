@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.38*
+*Vincendunkel · 1 January 2027 · Research essay, v0.39*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -115,6 +115,14 @@ A [network comparison](research/36-network-transfer.md) shows how a faster recom
 Suppose every success opens another task and the archive saves enough work to retry after failure. Even if every task eventually gets solved, [rare delays can drive the long-run discovery rate to zero](research/39-frontier-speed.md). One source of delay is an obstacle shared by apparently different approaches.
 
 In a [four-team example](research/40-route-diversity.md), each team starts with a 25% chance of success. With a common prerequisite, 1.72% of tasks remain unsolved after 32 rounds. With independent prerequisites the figure falls to 0.024%. The individual success distributions are identical. Recording which teams fail together would help distinguish these explanations.
+
+### Who pays for an alternative?
+
+Competition can reward a lab for leaving a crowded research method. In a [four-lab contest](research/41-route-incentives.md), the first departure is worth 6.04% of the prize to the departing lab and raises the chance of a group success by 7.5 percentage points. An entry cost of 7% can keep everyone on the incumbent.
+
+Even when half the labs explore on average, the way they coordinate matters. In [two equilibria of the same game](research/42-route-lottery.md), assigning exactly two independent entrants keeps discovery moving. Independent coin flips occasionally put every lab on one route. If they cannot switch, those rare tasks eventually consume almost all research time under the model's assumptions.
+
+An institution can [open a second route after repeated failures](research/43-entry-delay.md). To evaluate such a policy, record [planned deadlines as well as actual switches](research/44-deadline-tails.md). Most tasks finish before a late deadline becomes visible. The [incentives to launch a challenge](research/45-challenge-timing.md) can also change which delays arise in the first place.
 
 ## 4. A model of selection in one research cycle
 

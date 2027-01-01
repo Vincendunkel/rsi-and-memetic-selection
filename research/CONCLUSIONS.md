@@ -85,6 +85,8 @@ A [deadline for opening a second route](43-entry-delay.md) restores positive spe
 
 With [random delays](44-deadline-tails.md), positive speed requires a finite average of the logarithm of one plus the planned delay. Even a finite deadline on every task can violate this. Under uniform difficulty, the mean delay among actual switches is determined entirely by the switch rate. Recording planned delays also captures policies that rarely trigger.
 
+[Private costs can generate long delays](45-challenge-timing.md). In a head-to-head contest, failures make the incumbent easier to beat but also reduce the chance a challenge will be needed. With four labs a private cost of 0.40 leads to entry after four failures and 0.49 leads to 49. A payment conditional on a specific launch date can compensate both early and late entrants when failures are verifiable.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

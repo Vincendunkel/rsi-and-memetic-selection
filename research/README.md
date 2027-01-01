@@ -16,7 +16,7 @@ A lab can copy a procedure for recording failed experiments without inheriting a
 | Can one stalled editor restart another? | 33–35. [Horizontal transfer](33-horizontal-transfer.md), [donor choice](34-donor-choice.md) and [finite budgets](35-donor-policy.md) |
 | What changes when teams share operations? | 36–38. [Networks](36-network-transfer.md), [parallel deadlines](37-archive-budget.md) and [shared trials](38-trial-allocation.md) |
 | How fast can an expanding archive grow? | 39–40. [Waiting times](39-frontier-speed.md) and [independent routes](40-route-diversity.md) |
-| Which routes survive competition? | 41–44. [Incentives](41-route-incentives.md), [coordination](42-route-lottery.md), [entry timing](43-entry-delay.md) and [delay tails](44-deadline-tails.md) |
+| Which routes survive competition? | 41–45. [Incentives](41-route-incentives.md), [coordination](42-route-lottery.md), [entry timing](43-entry-delay.md), [delay tails](44-deadline-tails.md) and [launch payments](45-challenge-timing.md) |
 
 The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
@@ -68,6 +68,7 @@ The proposed research-agent experiment and independent replications of the empir
 | Can equal entry rates give different discovery speeds? | [42. Coordinated and independent entry](42-route-lottery.md) |
 | When should one lab switch after repeated failures? | [43. Entry deadlines](43-entry-delay.md) |
 | Can finite deadlines still give zero speed? | [44. Planned and observed delays](44-deadline-tails.md) |
+| When will a lab challenge the incumbent? | [45. Private timing and launch payments](45-challenge-timing.md) |
 
 ## Three different thresholds
 
@@ -124,6 +125,7 @@ python route_incentives.py
 python route_lottery.py
 python entry_delay.py
 python deadline_tails.py
+python challenge_timing.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -164,5 +166,6 @@ python deadline_tails.py
 - [route_lottery.py](route_lottery.py) compares [equilibrium waiting tails](route_lottery_results.csv) and draws the [delay figure](route_lottery.png).
 - [entry_delay.py](entry_delay.py) computes [setup costs and entry thresholds](entry_delay_results.csv) with integral bounds.
 - [deadline_tails.py](deadline_tails.py) checks [matched switch rates and finite observation windows](deadline_tails_results.csv).
+- [challenge_timing.py](challenge_timing.py) checks [privately chosen deadlines and payments](challenge_timing_results.csv) under a head-to-head contest.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).
