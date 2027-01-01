@@ -106,4 +106,4 @@ Run **python -B research/institution_stability.py**. The calculation propagates 
 
 The CSV reports selected impulse coefficients at the center. The proof uses all 500 coefficients and the infinite-tail bound. The weak restoring force makes population size and random sampling particularly relevant to interpreting this equilibrium.
 
-[Research notes](README.md) · [Previous](50-institution-mix.md)
+[Research notes](README.md) · [Previous](50-institution-mix.md) · [Next](52-finite-institutions.md)
