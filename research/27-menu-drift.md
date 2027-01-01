@@ -90,11 +90,11 @@ After selection the source is a function of the interface. The source and its me
 
 A fixed identity interface already breaks strictness. It gives $Q=S$ and no self-edit can succeed. A fresh independent evaluation interface makes the mean difference zero by symmetry. A preservation rule that protects the winning proposer can change which entry is removed, as in [Chapter 25](25-preservation.md). A lineage evaluating its own revised target is also outside the theorem because that target depends on the edit, as in [Chapter 26](26-counterfactual.md).
 
-The result identifies a cost of one specific form of greedy self-editing under random interfaces. It does not imply that real research systems must lose general editing ability when they improve.
+[Chapter 28](28-lineage-drift.md) follows the same mapping across rounds and gives a counterexample to the edge-by-edge argument after selection. The result here identifies a cost of one specific form of greedy self-editing under random interfaces. It does not imply that real research systems must lose general editing ability when they improve.
 
 ~~~sh
 python -B research/menu_drift.py
 python -B research/menu_drift.py --write
 ~~~
 
-[Research notes](README.md) · [Previous](26-counterfactual.md)
+[Research notes](README.md) · [Previous](26-counterfactual.md) · [Next](28-lineage-drift.md)
