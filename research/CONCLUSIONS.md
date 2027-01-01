@@ -97,7 +97,7 @@ With [fixed project slots](48-project-turnover.md), the same two rules exchange 
 
 When tasks are [mandatory after a handoff](49-mandatory-tasks.md), replacing a team can leave its underlying difficulty intact. At 10% turnover, coordinated assignments complete more mandatory tasks when half the replacements preserve their predecessors’ configurations. Independent choice wins if every replacement redraws all difficulties. These comparisons hold the assignment rule fixed within a task.
 
-When institutions [inherit one another’s unresolved approaches](50-institution-mix.md), either rule can grow when rare in the same environment. A selected example has a unique interior stationary mix with 58.69% of new starts coordinated. The invasion advantages are below one part per million. Stability and survival in a finite population remain separate questions.
+When institutions [inherit one another’s unresolved approaches](50-institution-mix.md), either rule can grow when rare in the same environment. A selected example has a unique interior stationary mix with 58.69% of new starts coordinated. The invasion advantages are below one part per million. The [full cohort dynamics](51-institution-stability.md) are locally stable at this point, but the slowest linear perturbation takes between 2.77 million and 3.31 million rounds to halve. This leaves survival in finite populations unresolved.
 
 ## What would change the central conclusion?
 

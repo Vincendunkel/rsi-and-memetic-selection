@@ -110,4 +110,4 @@ Run **python -B research/institution_mix.py**. The program also checks four shar
 
 A stationary calculation holds the age distribution consistent with constant inflows. It does not describe how the age distribution adjusts after a shock. Establishing dynamic stability requires following those cohorts through time.
 
-[Research notes](README.md) · [Previous](49-mandatory-tasks.md)
+[Research notes](README.md) · [Previous](49-mandatory-tasks.md) · [Next](51-institution-stability.md)
