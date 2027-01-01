@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.3*
+*Vincendunkel · 1 January 2027 · Research essay, v0.4*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -46,6 +46,8 @@ Two pieces of evidence clarify the distinction.
 The gap between these findings and the hypothesis is substantial. A preference for an animal is a long way from a reliable experimental strategy. **Can a learned method for producing better research survive transfer, retain its benefit, and then be transmitted again?** That is the first open question.
 
 A practical test is to randomize which of two equally useful versions a teacher demonstrates. One checks data conditions first and the other checks execution conditions first. Later, test both the student's decision to retry and the order of the checks on unfamiliar tasks. A change in adoption and a change in execution order answer different questions. [The transmission study](research/10-transmission.md) derives what can be learned from each and tests whether the signal reaches a second generation.
+
+Even if one student carries almost no information about a distant teacher, a whole cohort can retain a detectable signal. [Reconstruction on branching lineages](research/11-reconstruction.md) shows how the number of independent descendants and the errors they share change that conclusion.
 
 ## 3. Who decides what gets another generation?
 
@@ -158,6 +160,7 @@ python research/verify.py
 python research/thresholds.py
 python research/feedback.py
 python research/transmission.py
+python research/reconstruction.py
 ~~~
 
 To regenerate the two figures, install Matplotlib and run the first two scripts with --plot. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.

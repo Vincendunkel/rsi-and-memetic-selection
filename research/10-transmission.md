@@ -104,4 +104,4 @@ This follows by conditioning and using $E[Z]=0$. The ratio is unstable near $T_1
 
 Finally, evaluate editing quality separately using [the common-target design](04-experiment.md). A faithfully transmitted convention can be useless. A valuable procedure may survive while its arbitrary ordering convention disappears.
 
-[Exact checks and examples](transmission.py) · [Research notes](README.md) · [Previous](09-feedback.md)
+[Exact checks and examples](transmission.py) · [Research notes](README.md) · [Previous](09-feedback.md) · [Next](11-reconstruction.md)
