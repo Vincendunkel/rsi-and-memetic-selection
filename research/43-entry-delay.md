@@ -81,4 +81,4 @@ and deadline $d+1$ otherwise. Convexity gives the lower bound for every mixture,
 
 Run **python -B research/entry_delay.py**. The script bounds the tail of the second series after 100,000 terms by the integral test. It checks a separate sum of the marginal delay, the ordering of the thresholds through deadline 32 and a shift identity for the waiting-time series. The CSV reports the estimated thresholds and their series truncation bounds before decimal display rounding. These bounds exclude floating-point roundoff.
 
-[Research notes](README.md) · [Previous](42-route-lottery.md)
+[Research notes](README.md) · [Previous](42-route-lottery.md) · [Next](44-deadline-tails.md)
