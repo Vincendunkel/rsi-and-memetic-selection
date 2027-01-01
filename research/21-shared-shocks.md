@@ -121,4 +121,4 @@ The script reruns all 32,768 source blocks, checks all 12 conditional means agai
 
 The CSV reports percentile intervals conditional on the displayed frontier and simulated task model. It holds the frontier membership fixed, so the intervals exclude uncertainty in selecting the frontier and in the allocation assumptions. Reusing the Chapter 19 sample here gives a new mathematical interpretation of those data, not an independent learning experiment.
 
-[Research notes](README.md) · [Previous](20-record-value.md)
+[Research notes](README.md) · [Previous](20-record-value.md) · [Next](22-fixation.md)

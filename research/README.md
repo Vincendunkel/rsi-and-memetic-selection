@@ -4,7 +4,7 @@
 
 A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
 
-Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. [Chapter 21](21-shared-shocks.md) applies a selection model to the Chapter 19 outcomes. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
+Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. Chapters 21–22 apply selection models to the Chapter 19 outcomes. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
 ## Reading guide
 
@@ -31,6 +31,7 @@ Chapters 1–15 develop mathematical models with illustrative parameters. Chapte
 | Can the same diagnostic also teach a student? | [19. Reuse under environmental uncertainty](19-validation.md) |
 | Does the diagnostic itself carry more useful information? | [20. Matched record counts and acquisition costs](20-record-value.md) |
 | Does synchronized environmental change alter selection? | [21. Shared shocks and mixed teaching policies](21-shared-shocks.md) |
+| Will a rare policy survive finite funding rounds? | [22. Fixation, drift and initial representation](22-fixation.md) |
 
 ## Three different thresholds
 
@@ -64,6 +65,7 @@ python environment.py
 python validation.py
 python record_value.py
 python shared_shocks.py
+python fixation.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -81,5 +83,6 @@ python shared_shocks.py
 - [validation.py](validation.py) compares six policies on 32,768 fresh blocks at the mixture chosen from Chapter 18. See the [validation results](validation_results.csv).
 - [record_value.py](record_value.py) crosses the choice of diagnostic with the transmitted example in 24,576 paired blocks. See the [record comparisons](record_value_results.csv).
 - [shared_shocks.py](shared_shocks.py) recomputes the Chapter 19 outcomes and bootstraps the [selection thresholds](shared_shocks_results.csv) using 4,000 paired samples.
+- [fixation.py](fixation.py) solves finite selection chains and checks [19 fixation thresholds](fixation_results.csv) against the expected visits to intermediate states.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).
