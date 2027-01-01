@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.48*
+*Vincendunkel · 1 January 2027 · Research essay, v0.49*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 

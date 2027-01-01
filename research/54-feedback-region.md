@@ -91,4 +91,4 @@ These are stationary shares, not intervention thresholds. A temporary increase t
 
 The continuous result uses bounds at the two handoff endpoints and analytic inequalities between them. The numerical grid illustrates the size of the changes. Run **python -B research/feedback_region.py** to check the inequalities and solve for the interior shares. At full renewal the code also checks the closed form $x=(0.05-T(h))/0.03$.
 
-[Research notes](README.md) · [Previous](53-procedure-feedback.md)
+[Research notes](README.md) · [Previous](53-procedure-feedback.md) · [Next](55-institution-mutation.md)
