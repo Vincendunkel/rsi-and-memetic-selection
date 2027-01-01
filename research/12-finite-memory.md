@@ -85,4 +85,4 @@ Randomize the eligible teacher count separately from founder assignment. Hold ta
 
 If agreement rises without a rise in historical accuracy, common recent ancestry is a candidate explanation. If preserving the archive prevents decay, the single-parent model omitted an information channel. If teacher selection depends on signs, the exchangeability argument may fail. Record teacher identities, eligibility and costs to test those possibilities directly.
 
-[Verification and figure code](finite_memory.py) · [Research notes](README.md) · [Previous](11-reconstruction.md)
+[Verification and figure code](finite_memory.py) · [Research notes](README.md) · [Previous](11-reconstruction.md) · [Next](13-allocation.md)

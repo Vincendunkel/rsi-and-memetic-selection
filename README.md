@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.5*
+*Vincendunkel · 1 January 2027 · Research essay, v0.6*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -153,6 +153,8 @@ One way to find out is to interrupt the process. Remove the inherited failure re
 
 ## Reproduce the calculations
 
+The [teacher allocation study](research/13-allocation.md) compares two ways to spend the same budget. It gives a case where the allocation with the lowest mean squared error for a linear predictor differs from the one that most often identifies the founder correctly.
+
 The [mathematical companion](research/ESSAY.md) explains why a method can spread while research ability stalls. The [research notes](research/README.md) give proofs, model assumptions, figures and a proposed experiment. All numerical examples are illustrative. The scripts check calculations using synthetic inputs.
 
 From the repository root, run the following commands with Python and NumPy installed.
@@ -164,6 +166,7 @@ python research/feedback.py
 python research/transmission.py
 python research/reconstruction.py
 python research/finite_memory.py
+python research/allocation.py
 ~~~
 
 To regenerate the figures, install Matplotlib and run verify.py, thresholds.py and finite_memory.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
