@@ -1,0 +1,49 @@
+# Selection, transmission and recursive improvement
+
+[Main essay](../README.md) · [Short mathematical companion](ESSAY.md) · [Original v0.1 essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
+
+A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
+
+All numerical examples use hypothetical parameters. The scripts check calculations. No agent experiment or independent reproduction of the empirical studies in the essay is reported.
+
+## Reading guide
+
+| Question | Research note |
+|---|---|
+| What determines whether a rare method spreads? | [1. Adoption dynamics, peer contact and extinction](01-dynamics.md) |
+| Can a positive interaction appear without invention? | [2. Selection within and between organizations](02-selection.md) |
+| Which procedures dominate the ancestry of future projects? | [3. Lineage gains and cycle decomposition](03-lineages.md) |
+| What could distinguish copying from better editing? | [4. Randomized interventions and rollback tests](04-experiment.md) |
+| When does competition discourage further revision? | [5. Development delays and spillovers](05-investment.md) |
+| How much effort does selection favor? | [6. Investment and net improvement thresholds](06-thresholds.md) |
+| Can individual gains coexist with a population plateau? | [7. Rediscovery, resets and shared archives](07-population.md) |
+| Which transmission channel should be repaired first? | [8. Memory loss across networks](08-memory.md) |
+| When can improvements generate enough further improvements to persist? | [9. Feedback, reproduction and saturation](09-feedback.md) |
+
+## Three different thresholds
+
+In the simplest model $rq$ measures the growth of a rare method. In the effort model, $z=\lambda B/(c+\mu)$ must exceed one for investment to pay and $1/(1-\delta/G)$ for retained lineages to improve. In the feedback model, $\mathcal R=\kappa a^\top(I-R)^{-1}u$ measures the direct gains a revision generates over its lifetime. Each criterion belongs to its own assumptions. They cannot simply be multiplied.
+
+![Population growth peaks at an intermediate incentive level. Sharing accumulated results changes the long-run trajectory.](thresholds.png)
+
+Left, the example in Chapters 6 and 7 has a numerical peak near $z=6.28$ on the tested grid. Right, all curves use $r=2,q=0.9,u=0.01,g=1$ and the same adoption share of about 80.25%. They differ only in how much knowledge enters permanent shared storage.
+
+![Four model examples showing retention, peer contact, funding bias and benefit spillovers](dynamics.png)
+
+The four panels illustrate separate models from Chapters 1, 3 and 5. In panel C, users lose one unit per round and nonusers gain one. A higher user share can therefore coincide with a decline in ability.
+
+## Reproduction
+
+Run from this directory with Python and NumPy. Matplotlib is required only for the optional --plot argument to the first two scripts.
+
+~~~sh
+python verify.py
+python thresholds.py
+python feedback.py
+~~~
+
+- [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
+- [thresholds.py](thresholds.py) checks selected effort, adoption and reset dynamics and searches a finite grid for the peak in population gain.
+- [feedback.py](feedback.py) checks 300 synthetic networks, sensitivity formulas and a scalar saturation example.
+
+Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

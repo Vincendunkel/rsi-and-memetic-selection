@@ -2,7 +2,9 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.1*
+*Vincendunkel · 1 January 2027 · Research essay, v0.2*
+
+[Mathematical companion](research/ESSAY.md) · [Nine research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
 Imagine two AI research teams with the same compute budget. One spends it improving a model’s answers. The other spends part of it improving the procedure that decides which experiments to run next. The first team may win this quarter’s benchmark. The second may discover a method that makes every subsequent research cycle more productive.
 
@@ -88,6 +90,14 @@ Take 100 projects. Twenty use the method and receive twice as many opportunities
 
 Even a twofold resource advantage can coexist with a shrinking share. Conversely, the last row could describe a method that merely makes results look impressive to a funder. **There is no term for actual research quality in this equation.** To infer stronger RSI, we must separately show that the transmitted method improves the capacity to produce further gains.
 
+What happens if the same allocation rule persists? In this large-population model, when $rq>1$, any positive initial share converges to
+
+$$
+p_*=\frac{rq-1}{r-1}.
+$$
+
+The three rows above approach **0%, 20%, and 80%**. The middle row looks stationary even though funding raises the users’ share of opportunities from one fifth to one third every round. Transmission losses exactly offset that advantage. In a finite population with independent sampling and imperfect retention, even a method with a positive deterministic equilibrium can disappear. The [derivation and finite-population example](research/01-dynamics.md) quantify that risk.
+
 Horizontal diffusion adds another complication. If a fraction $h$ of the remaining successors adopts the method from peers after this step, its final share becomes $p' + h(1-p')$. For example, in the first row, adoption by just 5 of the 100 remaining successors raises the share to 25 of 120, or 20.8%. Looking only at the final share would conceal the weakness of inheritance.
 
 ## 5. How strong is the evidence for recursion?
@@ -117,6 +127,10 @@ In the no-transfer groups, start each round with fresh agents and keep project i
 2. **Improvement ability.** Give earlier and later agents identical unseen targets to improve, including targets that select experiments themselves. Test the revised targets on fresh tasks. Compare gains at equal cost and report uncertainty across independent runs.
 3. **Interaction.** Does performance-based funding increase the effect of transmission on improvement ability? Compare the transfer advantage in the right column with the transfer advantage in the left.
 
+A positive interaction has at least two possible explanations. Existing strong editors might account for more of the population, or individual editors might become better at improving other editors. In a [worked counterexample](research/ESSAY.md#a-positive-experimental-result-with-no-new-invention), the interaction is +1.5 points even though both methods are frozen.
+
+To separate these effects, fork the same editor before a proposed revision. Keep the revision in one branch and roll it back in the other after identical compute expenditure. Give each branch a fresh copy of the same unfamiliar editor. Then ask the two resulting editors to improve identical unseen targets. This extra step tests whether the revision helped produce a better editor. Repeat with independently sampled lineages, including those that lost funding.
+
 Then change the reward from weekly apparent successes to gains that survive independent replication. If the winning strategy changes, the institutional rule is part of the explanation.
 
 The strongest challenge to the hypothesis would be a method that spreads efficiently, attracts resources, and still fails to help successive agents improve fresh targets. That result would show selection for adoption with no measurable increase in recursive ability. If every group independently rediscovers the routine at the same rate, the memetic explanation adds little.
@@ -129,6 +143,20 @@ It is also possible for oversight to strengthen selection for careful research. 
 
 The question is therefore concrete. **When a research method wins the next round of funding, what exactly has it become better at doing?** If the answer is “producing more reliable improvements under independent tests,” the two mechanisms may reinforce genuine research progress. If the answer is “winning the funding decision,” the same process can amplify an illusion.
 
----
+One way to find out is to interrupt the process. Remove the inherited failure records in one group, the procedure for consulting them in another, and permission to revise that procedure in a third. Compare each group with an intact control. Which intervention erases the next generation’s advantage?
 
-*Discussion welcome. A particularly useful counterexample would identify a research routine that spreads across systems while making them worse at improving new targets.*
+## Reproduce the calculations
+
+The [mathematical companion](research/ESSAY.md) explains why a method can spread while research ability stalls. The [nine research notes](research/README.md) give proofs, model assumptions, figures and a proposed experiment. All numerical examples are illustrative. The scripts check calculations using synthetic inputs.
+
+From the repository root, run the following commands with Python and NumPy installed.
+
+~~~sh
+python research/verify.py
+python research/thresholds.py
+python research/feedback.py
+~~~
+
+To regenerate the two figures, install Matplotlib and run the first two scripts with --plot. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
+
+*Discussion welcome. Which research routines have you seen spread even as their users became worse at improving unfamiliar systems?*
