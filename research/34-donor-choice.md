@@ -75,4 +75,4 @@ This comparison does not establish that the best donor always minimizes expected
 
 Run **python -B research/donor_choice.py**. The script uses integer trajectory counts and floating-point panel averages. For one and two donors through six labels it compares copy rates, restart rates and final ranks with a separate enumeration of recipient trajectories and donor endpoint tuples.
 
-[Research notes](README.md) · [Previous](33-horizontal-transfer.md)
+[Research notes](README.md) · [Previous](33-horizontal-transfer.md) · [Next](35-donor-policy.md)

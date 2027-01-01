@@ -63,6 +63,8 @@ The first-round funding threshold can fail [in the next generation](31-repeat-fu
 
 [Donor choice](34-donor-choice.md) can make a count of subsequent improvements misleading. For a single enabled operation and an untested recipient interface, the nearest better donor maximizes the chance of further edits. With many donors the best available operation can solve the task immediately, leaving no further edits to report.
 
+With [a fixed budget after transfer](35-donor-policy.md), the strongest donor maximizes expected final repair performance when at most one attempt remains. With more attempts, a weaker donor sometimes wins. For linear and geometric weights it suffices to compare the two extremes among eligible donors. Uneven value gaps can make an intermediate donor optimal.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

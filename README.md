@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.28*
+*Vincendunkel · 1 January 2027 · Research essay, v0.29*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -101,6 +101,12 @@ Imagine seeing the same percentage of teams improve their own tools every quarte
 In a [model with six actions and four enabled](research/29-two-holes.md), the answer is at most two. A [fourfold reward](research/30-success-funding.md) for a successful edit restores the original distribution of proposed actions in the first round. [Paying it again](research/31-repeat-funding.md) leaves teams less effective on unfamiliar editors under equally spaced action values.
 
 Now let new teams fill 1% of positions every round and give winners twenty times as many successor opportunities. At [equilibrium](research/32-renewal-selection.md), 3.81% of teams succeed each round and about 79% of those successes come from continuing teams. The population keeps reporting improvements while its average ability stays flat. Following a revision across generations can reveal where each run ends.
+
+### What can two stalled teams learn from each other?
+
+A copied operation may behave differently in a new setting. In a [six-branch model](research/33-horizontal-transfer.md), 3.55% of all ordered pairs of stalled editors make a further self-edit after a single transfer. In 1.48% of pairs, the recipient finishes above the best combination of operations either team had previously enabled. Each editor still faces a finite limit on improvements.
+
+Choosing a donor also changes what counts as success. In the [one-operation model](research/34-donor-choice.md), borrowing from a slightly better team maximizes the chance of another self-edit. Borrowing the best available operation can leave nothing to improve. A [fixed-budget comparison](research/35-donor-policy.md) evaluates both choices by the final repair score.
 
 ## 4. A model of selection in one research cycle
 
