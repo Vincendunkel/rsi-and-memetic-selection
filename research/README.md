@@ -4,7 +4,7 @@
 
 A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
 
-Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. Chapters 21–23 apply selection models to the Chapter 19 outcomes. Chapters 24–26 implement nested editing, operation preservation and paired comparisons in a finite program family. [Chapter 27](27-menu-drift.md) proves a one-step result for arbitrary finite repertoire size. [Chapter 28](28-lineage-drift.md) studies the same interface over multiple rounds. [Chapter 29](29-two-holes.md) solves both rounds when two actions are missing. [Chapter 30](30-success-funding.md) brings funding back into the editing model. [Chapter 31](31-repeat-funding.md) follows the same funded lineages into a second round. [Chapter 32](32-renewal-selection.md) lets new founders enter over an unlimited number of rounds. [Chapter 33](33-horizontal-transfer.md) lets one stalled editor copy from another. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
+Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. Chapters 21–23 apply selection models to the Chapter 19 outcomes. Chapters 24–26 implement nested editing, operation preservation and paired comparisons in a finite program family. [Chapter 27](27-menu-drift.md) proves a one-step result for arbitrary finite repertoire size. [Chapter 28](28-lineage-drift.md) studies the same interface over multiple rounds. [Chapter 29](29-two-holes.md) solves both rounds when two actions are missing. [Chapter 30](30-success-funding.md) brings funding back into the editing model. [Chapter 31](31-repeat-funding.md) follows the same funded lineages into a second round. [Chapter 32](32-renewal-selection.md) lets new founders enter over an unlimited number of rounds. [Chapter 33](33-horizontal-transfer.md) lets one stalled editor copy from another. [Chapter 34](34-donor-choice.md) compares ways to select a donor. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
 ## Reading guide
 
@@ -43,6 +43,7 @@ Chapters 1–15 develop mathematical models with illustrative parameters. Chapte
 | Does the same reward work twice? | [31. Repeat winners](31-repeat-funding.md) |
 | Can finite lineages sustain recurring successes? | [32. Founder replacement and selection](32-renewal-selection.md) |
 | Can two stalled editors restart improvement? | [33. Horizontal transfer](33-horizontal-transfer.md) |
+| Which donor maximizes further self-edits? | [34. Choosing a donor](34-donor-choice.md) |
 
 ## Three different thresholds
 
@@ -88,6 +89,7 @@ python success_funding.py
 python repeat_funding.py
 python renewal_selection.py
 python horizontal_transfer.py
+python donor_choice.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -117,5 +119,6 @@ python horizontal_transfer.py
 - [repeat_funding.py](repeat_funding.py) checks [two-round funding outcomes](repeat_funding_results.csv) under inherited interfaces.
 - [renewal_selection.py](renewal_selection.py) solves [336 stationary populations](renewal_selection_results.csv) and checks finite rewards against class iteration.
 - [horizontal_transfer.py](horizontal_transfer.py) counts [ordered pairs of stalled editors](horizontal_transfer_results.csv) and separates copying from further edits.
+- [donor_choice.py](donor_choice.py) compares [best and nearest better donors](donor_choice_results.csv) with the same panel size.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

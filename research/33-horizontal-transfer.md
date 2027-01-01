@@ -57,4 +57,4 @@ Conditional on an accepted copy, 8.48% resume self-editing. Averaged over all pa
 
 The program groups donors by final set and recipients by final set, permutation and number of prior edits, weighting every pairing by its exact multiplicity. Through four labels it also scans all ordered pairs directly using a separate score-based implementation. Run **python -B research/horizontal_transfer.py**. The CSV also counts pairs where both endpoints were suboptimal before contact and the recipient reached the optimum.
 
-[Research notes](README.md) · [Previous](32-renewal-selection.md)
+[Research notes](README.md) · [Previous](32-renewal-selection.md) · [Next](34-donor-choice.md)
