@@ -19,6 +19,7 @@ All numerical examples use hypothetical parameters. The scripts check calculatio
 | Can individual gains coexist with a population plateau? | [7. Rediscovery, resets and shared archives](07-population.md) |
 | Which transmission channel should be repaired first? | [8. Memory loss across networks](08-memory.md) |
 | When can improvements generate enough further improvements to persist? | [9. Feedback, reproduction and saturation](09-feedback.md) |
+| Can we distinguish inheritance from rediscovery? | [10. Randomized variants and bounds on transmission](10-transmission.md) |
 
 ## Three different thresholds
 
@@ -40,10 +41,12 @@ Run from this directory with Python and NumPy. Matplotlib is required only for t
 python verify.py
 python thresholds.py
 python feedback.py
+python transmission.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
 - [thresholds.py](thresholds.py) checks selected effort, adoption and reset dynamics and searches a finite grid for the peak in population gain.
 - [feedback.py](feedback.py) checks 300 synthetic networks, sensitivity formulas and a scalar saturation example.
+- [transmission.py](transmission.py) enumerates 43,758 joint tables with ten observations, checks sharp bounds for 4,356 pairs of marginals and reconstructs compatible channels using exact fractions.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

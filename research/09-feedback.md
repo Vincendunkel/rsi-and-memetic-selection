@@ -77,4 +77,4 @@ The factor $rq$ describes growth of rare users in the simplest model. The quanti
 
 ---
 
-[Research notes](README.md) · [Previous](08-memory.md)
+[Research notes](README.md) · [Previous](08-memory.md) · [Next](10-transmission.md)
