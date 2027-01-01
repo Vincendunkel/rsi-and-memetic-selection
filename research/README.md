@@ -15,7 +15,7 @@ A lab can copy a procedure for recording failed experiments without inheriting a
 | Can recurring successes hide a limit? | 30–32. [Rewards](30-success-funding.md), [repeat winners](31-repeat-funding.md) and [founder replacement](32-renewal-selection.md) |
 | Can one stalled editor restart another? | 33–35. [Horizontal transfer](33-horizontal-transfer.md), [donor choice](34-donor-choice.md) and [finite budgets](35-donor-policy.md) |
 | What changes when teams share operations? | 36–38. [Networks](36-network-transfer.md), [parallel deadlines](37-archive-budget.md) and [shared trials](38-trial-allocation.md) |
-| How fast can an expanding archive grow? | 39. [Waiting times and changes of approach](39-frontier-speed.md) |
+| How fast can an expanding archive grow? | 39–40. [Waiting times](39-frontier-speed.md) and [independent routes](40-route-diversity.md) |
 
 The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
@@ -62,6 +62,7 @@ The proposed research-agent experiment and independent replications of the empir
 | Can an archive protect live successes by a deadline? | [37. Testing budgets and replay](37-archive-budget.md) |
 | When should a less likely team test first? | [38. Allocating a shared trial budget](38-trial-allocation.md) |
 | Can unlimited discovery have zero speed? | [39. Retention, retries and changing approaches](39-frontier-speed.md) |
+| How many independent routes sustain discovery? | [40. Shared prerequisites and route diversity](40-route-diversity.md) |
 
 ## Three different thresholds
 
@@ -113,6 +114,7 @@ python network_transfer.py
 python archive_budget.py
 python trial_allocation.py
 python frontier_speed.py
+python route_diversity.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -148,5 +150,6 @@ python frontier_speed.py
 - [archive_budget.py](archive_budget.py) checks [matched round budgets](archive_budget_results.csv) and counts fresh tests.
 - [trial_allocation.py](trial_allocation.py) solves [serial testing decisions](trial_allocation_results.csv) and verifies a reversal by enumeration.
 - [frontier_speed.py](frontier_speed.py) checks [waiting times and long-run discovery rates](frontier_speed_results.csv) under persistent difficulty.
+- [route_diversity.py](route_diversity.py) compares [160 matched allocations and waiting horizons](route_diversity_results.csv) with shared and private prerequisites.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

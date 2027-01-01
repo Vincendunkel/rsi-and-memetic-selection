@@ -81,4 +81,4 @@ With no changes the capped mean looks modest even though the uncapped mean is in
 
 Run **python -B research/frontier_speed.py**. The script checks the waiting-time tails through 32 rounds using two exact rational calculations. One conditions on the first change. The other propagates the unnormalized density of the failure probability after each round. For intermediate switch rates the speed calculation bounds the omitted series by a geometric tail of at most $10^{-14}$ before floating-point rounding.
 
-[Research notes](README.md) · [Previous](38-trial-allocation.md)
+[Research notes](README.md) · [Previous](38-trial-allocation.md) · [Next](40-route-diversity.md)
