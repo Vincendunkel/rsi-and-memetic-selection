@@ -105,6 +105,10 @@ The [two stable regimes](54-feedback-region.md) also occur without centering the
 
 [Symmetric changes during copying](55-institution-mutation.md) can remove stationary regimes. With 20% turnover and a fresh approach at every handoff, the model changes from three stationary mixtures to one near 308 changes per million new groups. At 400 per million, coordinated groups account for only 11.50% of completions. In a [deliberately tuned near-symmetric example](56-near-symmetry.md), the number of solutions goes from three to one, back to three and finally to one. All three changes occur within less than a billionth in copying probability. These counts leave transition times open.
 
+## Can selection change the copying process itself?
+
+A [perfectly inherited copying policy](57-rate-selection.md) that reduces switching between rules can spread at any stationary mixture where the two rules have unequal completion probabilities. This can reinforce either convention. With 20% turnover, halving the switching rate from 100 to 50 per million starts buys only 11 to 48 extra successor opportunities per million across three stationary mixtures. A small direct cost can change the outcome.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

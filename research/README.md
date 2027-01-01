@@ -19,6 +19,7 @@ A lab can copy a procedure for recording failed experiments without inheriting a
 | Which routes survive competition? | 41–46. [Incentives](41-route-incentives.md), [coordination](42-route-lottery.md), [entry timing](43-entry-delay.md), [delay tails](44-deadline-tails.md), [launch payments](45-challenge-timing.md) and [hidden effort](46-effort-contract.md) |
 | How do institutions reproduce? | 47–52. [Growth](47-institution-growth.md), [fixed capacity](48-project-turnover.md), [mandatory tasks](49-mandatory-tasks.md), [mixed institutions](50-institution-mix.md), [stability](51-institution-stability.md) and [finite populations](52-finite-institutions.md) |
 | Can research methods shape their own selection? | 53–56. [Procedures](53-procedure-feedback.md), [two stable regimes](54-feedback-region.md), [mutation](55-institution-mutation.md) and [near symmetry](56-near-symmetry.md) |
+| How does the rate of change evolve? | 57. [Selection on rates](57-rate-selection.md) |
 
 The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
@@ -82,6 +83,7 @@ The proposed research-agent experiment and independent replications of the empir
 | Does lock-in require a carefully centered example? | [54. A range with two stable institutions](54-feedback-region.md) |
 | Can small copying errors remove a stationary regime? | [55. Institutional mutation](55-institution-mutation.md) |
 | Can three stationary shares disappear and return? | [56. Near symmetry](56-near-symmetry.md) |
+| Can copying accuracy itself be selected? | [57. Selection on copying rates](57-rate-selection.md) |
 
 ## Three different thresholds
 
@@ -150,6 +152,7 @@ python procedure_feedback.py
 python feedback_region.py
 python institution_mutation.py
 python near_symmetry.py
+python rate_selection.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -202,5 +205,6 @@ python near_symmetry.py
 - [feedback_region.py](feedback_region.py) checks the bounds for two locally stable regimes and reports [twenty stationary mixtures](feedback_region_results.csv).
 - [institution_mutation.py](institution_mutation.py) locates [stationary mixtures and copying thresholds](institution_mutation_results.csv).
 - [near_symmetry.py](near_symmetry.py) checks [four discriminant signs](near_symmetry_results.csv) with bounded transform error.
+- [rate_selection.py](rate_selection.py) checks [lifetime growth, calendar growth and the cost of fidelity](rate_selection_results.csv) on stationary branches.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

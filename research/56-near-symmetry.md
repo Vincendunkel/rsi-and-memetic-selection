@@ -72,4 +72,4 @@ Run **python -B research/near_symmetry.py**. It computes $U_C,U_I$ from the firs
 
 These are changes in the stationary equation. They do not imply that a population following a changing error rate will visit every branch.
 
-[Research notes](README.md) · [Previous](55-institution-mutation.md)
+[Research notes](README.md) · [Previous](55-institution-mutation.md) · [Next](57-rate-selection.md)
