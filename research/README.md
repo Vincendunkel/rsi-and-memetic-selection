@@ -1,6 +1,6 @@
 # Selection, transmission and recursive improvement
 
-[Main essay](../README.md) · [Short mathematical companion](ESSAY.md) · [Original v0.1 essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
+[Conclusions so far](CONCLUSIONS.md) · [Main essay](../README.md) · [Short mathematical companion](ESSAY.md) · [Original v0.1 essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
 A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
 
@@ -48,7 +48,7 @@ The four panels illustrate separate models from Chapters 1, 3 and 5. In panel C,
 
 ## Reproduction
 
-Run from this directory with Python and NumPy. Matplotlib is required only for the optional --plot argument to the first two scripts, finite_memory.py and validation.py.
+From the repository root run **python -B reproduce.py** to execute the suite and compare CSV output with the published tables. For individual checks, run the commands below from this directory with Python and NumPy. Matplotlib is required only for the optional --plot argument to the first two scripts, finite_memory.py and validation.py.
 
 ~~~sh
 python verify.py

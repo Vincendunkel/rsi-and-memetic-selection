@@ -1,0 +1,50 @@
+# What can we conclude so far?
+
+**Competition can spread a research procedure without any agent wanting to improve itself. Whether that procedure makes future improvements easier is a separate, measurable question.** The models give conditions for these processes to reinforce one another. The experiments so far test the transmission of simple rules. They do not establish autonomous recursive improvement in AI research.
+
+[Main essay](../README.md) · [All 23 chapters](README.md) · [Reproduction script](../reproduce.py)
+
+## What a rise in adoption tells us
+
+In the simplest model a rare method grows if $rq>1$, where $r$ is its relative number of successor opportunities and $q$ its retention probability. With twice as many opportunities and 60% retention, 20% adoption is stationary. Selection and loss are both active even though the observed share is flat. Peer learning, rediscovery and small populations change this prediction. [Chapter 1](01-dynamics.md)
+
+A stronger funding preference can also make different founding populations converge toward the same procedure. In the [32-project example](14-funding-memory.md), after five rounds a fourfold preference raises the average funded share from 50% to about 86%, while the best inference about the original variant falls from 90% accuracy to 57%. A popular convention can reveal the present funding rule more clearly than its origin.
+
+## What a rise in performance tells us
+
+Funders can increase the average performance of a population simply by giving existing strong methods more descendants. The [frozen-method counterexample](02-selection.md) gives a positive interaction of 1.5 points between funding and transfer, although neither method can change. To identify improvements within a lineage, split the same editor into retained and rolled-back versions, give them identical unfamiliar editors to revise, and test those revised editors on fresh targets. [Chapter 4](04-experiment.md)
+
+Competition can even select for an investment that slows decline without reversing it. In [one effort model](06-thresholds.md), the incentive ratio $z$ must exceed one for positive investment to pay. It must exceed $1/(1-\delta/G)$ for a retained lineage to gain ability, where $\delta$ is the amount lost each round and $G$ bounds gross gains. These cutoffs depend on the specified cost and benefit functions.
+
+## What must survive across generations?
+
+A student can learn the procedure for logging failures while inheriting an empty archive. When rediscovery resets accumulated results, the [population model](07-population.md) can maintain 80% adoption and show gains in every surviving lineage while average progress approaches zero. A shared archive can change the outcome if it preserves useful, nonduplicated gains. In a [connected finite memory model](08-memory.md), even one lossy channel can eventually bound the average stock under fixed increments. Protected stores, amplification and nonlinear feedback change the assumptions.
+
+## When can an improvement sustain further improvement?
+
+Track one useful revision as its contribution decays. Measure the additional improvements it directly enables before disappearing. In a nonnegative linear model with retention matrix $R$ satisfying $\rho(R)<1$, injection vector $u$ and innovation response $\kappa a^\top$, the lifetime total in units of the initial revision is
+
+$$
+\mathcal R=\kappa a^\top(I-R)^{-1}u.
+$$
+
+The linear update has a growing direction exactly when $\mathcal R>1$. The initial state must reach that direction. In [Chapter 9](09-feedback.md), two systems both have $\mathcal R=1.5$ and nearly identical early growth. One grows exponentially and the other approaches a fixed level because innovation saturates. Even genuine feedback does not settle how fast calendar-time progress will be.
+
+## What has actually been tested?
+
+These are paired synthetic studies of Boolean classifiers. The endpoint is exact recovery of a known function over 256 possible inputs. Each comparison is internal to its own study.
+
+| Question | Result |
+|---|---|
+| Does pairing examples with the right decisions matter? | At 24 demonstrations per transfer, second-generation recovery was 58.50% with matched examples and 0.88% after shuffling. [Chapter 16](16-relay-experiment.md) |
+| Can an equivalent procedure travel better? | Under a fixed query budget, early stopping raised recovery from 9.86% to 21.95%. With the same examples the two orders produced identical programs. [Chapter 17](17-stopping.md) |
+| Can the advantage reverse? | Yes. Swapping input frequencies reversed which inherited order helped. The estimated frequency where two fixed policies tied shifted from 46.66% to 50.02% in a fresh run. [Chapter 18](18-environment.md) · [Chapter 19](19-validation.md) |
+| Is a retained diagnostic unusually informative? | At equal sample size the estimated difference versus a fresh record was −0.012 percentage points, with an interval spanning zero. When saved queries could fund more teaching, reuse gained 1.14 points. [Chapter 20](20-record-value.md) |
+
+## How institutions affect survival
+
+The last three chapters use the learner results as inputs to hypothetical funding rules. Shared changes across labs favor policies that avoid severe losses in bad rounds. A small population can still lose a policy with a long-run growth advantage. If funders see one trial per project, even the direction of selection can differ from the prediction using underlying success rates. The fallback after everyone fails can favor an incumbent even when both policies are equally good. [Shared shocks](21-shared-shocks.md) · [Finite populations](22-fixation.md) · [Noisy evaluation](23-noisy-funding.md)
+
+## What would change the central conclusion?
+
+The outstanding test is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

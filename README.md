@@ -2,9 +2,9 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.16*
+*Vincendunkel · 1 January 2027 · Research essay, v0.17*
 
-[Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
+[Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
 Imagine two AI research teams with the same compute budget. One spends it improving a model’s answers. The other spends part of it improving the procedure that decides which experiments to run next. The first team may win this quarter’s benchmark. The second may discover a method that makes every subsequent research cycle more productive.
 
@@ -181,28 +181,12 @@ The [teacher allocation study](research/13-allocation.md) compares two ways to s
 
 The [mathematical companion](research/ESSAY.md) explains why a method can spread while research ability stalls. The [research notes](research/README.md) give proofs, model assumptions, figures and a proposed experiment. The scripts check theoretical calculations and reproduce the synthetic learning studies.
 
-From the repository root, run the following commands with Python and NumPy installed.
+From the repository root, run the [reproduction script](reproduce.py) with Python and NumPy.
 
 ~~~sh
-python research/verify.py
-python research/thresholds.py
-python research/feedback.py
-python research/transmission.py
-python research/reconstruction.py
-python research/finite_memory.py
-python research/allocation.py
-python research/funding_memory.py
-python research/scale.py
-python research/relay_experiment.py
-python research/stopping.py
-python research/environment.py
-python research/validation.py
-python research/record_value.py
-python research/shared_shocks.py
-python research/fixation.py
-python research/noisy_funding.py
+python -B reproduce.py
 ~~~
 
-To regenerate the figures, install Matplotlib and run verify.py, thresholds.py, finite_memory.py and validation.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
+It runs the indexed research scripts in a temporary directory, compares the generated CSV rows with the published tables and checks local Markdown links. Add --figures with Matplotlib installed to render the four figures and check their dimensions and contrast. The [research index](research/README.md#reproduction) lists the individual commands. The scripts were tested with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2. Other numerical environments may differ in the last reported digits.
 
 *Discussion welcome. Which research routines have you seen spread even as their users became worse at improving unfamiliar systems?*
