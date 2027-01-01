@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.25*
+*Vincendunkel · 1 January 2027 · Research essay, v0.26*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -93,6 +93,14 @@ Who encounters the same setback also matters. Suppose a project earns successor 
 A growth advantage can still leave a new practice vulnerable. With [32 slots and one team using the practice](research/22-fixation.md), at a shared reversal frequency of 20%, the probability of eventually filling all slots rises from 3.125% under neutrality to 4.51% under selection. In this model a lost policy cannot return.
 
 The number of trials behind a score matters too. In a [two-project calculation](research/23-noisy-funding.md), the predicted winner changes when a funder sees one trial per project instead of the underlying success rates. The calculation also distinguishes three ways to allocate slots when every trial fails.
+
+### Can a steady stream of successes hide a limit?
+
+Imagine seeing the same percentage of teams improve their own tools every quarter. Most of the successes come from teams that were already active last quarter. How many consecutive improvements can one team sustain?
+
+In a [model with six actions and four enabled](research/29-two-holes.md), the answer is at most two. A [fourfold reward](research/30-success-funding.md) for a successful edit restores the original distribution of proposed actions in the first round. [Paying it again](research/31-repeat-funding.md) leaves teams less effective on unfamiliar editors under equally spaced action values.
+
+Now let new teams fill 1% of positions every round and give winners twenty times as many successor opportunities. At [equilibrium](research/32-renewal-selection.md), 3.81% of teams succeed each round and about 79% of those successes come from continuing teams. The population keeps reporting improvements while its average ability stays flat. Following a revision across generations can reveal where each run ends.
 
 ## 4. A model of selection in one research cycle
 

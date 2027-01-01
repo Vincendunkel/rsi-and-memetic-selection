@@ -118,4 +118,4 @@ For the stress test, add 10,000 to every linear weight except the last. At ten a
 
 Run **python -B research/repeat_funding.py**. The program compares the count formula with individual inherited trajectories through seven labels, checks the first funded distribution, and evaluates exact rational thresholds before rounding the displayed effects. This model ends after two possible edits. It cannot demonstrate indefinitely sustained improvement.
 
-[Research notes](README.md) · [Previous](30-success-funding.md)
+[Research notes](README.md) · [Previous](30-success-funding.md) · [Next](32-renewal-selection.md)

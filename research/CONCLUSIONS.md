@@ -57,6 +57,8 @@ A [one-step theorem](27-menu-drift.md) explains the average decline for any fini
 
 The first-round funding threshold can fail [in the next generation](31-repeat-funding.md). With two actions missing and equally spaced repair values, even allocating every second-round opportunity to repeat winners leaves a loss after the first payment restored the menu distribution. Starting at ten actions, different repair values can reverse that conclusion. Restoring proposal frequencies leaves the inherited history of the editors intact.
 
+[Ongoing entry](32-renewal-selection.md) can sustain repeated success at the population level even with a fixed limit on each lineage. In one example, 1% new teams each round and twentyfold rewards sustain a 3.81% success rate. Most successes come from continuing teams. No lineage succeeds three times, and the stationary population accumulates no further net improvement.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.
