@@ -89,6 +89,10 @@ With [random delays](44-deadline-tails.md), positive speed requires a finite ave
 
 If a challenger can [skip early tests](46-effort-contract.md), paying for a launch after two failures can reward withholding effort. In a four-lab model, supplementing the launch payment with two rewards for verifiable early successes restores weak compliance. The minimum expected supplement within this payment family is 17/540 in prize units per assigned task.
 
+## When institutions themselves spread
+
+[Groups that reproduce after each completion](47-institution-growth.md) can favor an assignment rule with zero long-run discovery speed on a continuing lineage. With a 5% chance of one extra coordination round, the ranking of expected births reverses near 1.078 successors per completed task. The model assumes unlimited expansion and fresh tasks for each descendant.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

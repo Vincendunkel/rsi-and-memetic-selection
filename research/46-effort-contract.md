@@ -86,4 +86,4 @@ A payment rule can change the frequency of the failures used to trigger it. In t
 
 Run **python -B research/effort_contract.py**. The program uses rational arithmetic for every plan through two rounds, verifies the binding constraints, tests a strict variant and enumerates deviations through eight rounds as a check on the general late-entry bound.
 
-[Research notes](README.md) · [Previous](45-challenge-timing.md)
+[Research notes](README.md) · [Previous](45-challenge-timing.md) · [Next](47-institution-growth.md)
