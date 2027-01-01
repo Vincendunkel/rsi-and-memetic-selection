@@ -94,4 +94,4 @@ python -B research/record_value.py --write
 
 The second command regenerates the CSV. The implementation caches cumulative candidate losses and verifies its selected programs against direct refitting on the first 32 blocks. It checks matched record counts and exact cancellation at equal prefix lengths throughout. The final three columns report block diagnostics repeated on each policy row within a scope. For the mixture they are weighted averages of the environment-specific event frequencies.
 
-[Research notes](README.md) · [Previous](19-validation.md)
+[Research notes](README.md) · [Previous](19-validation.md) · [Next](21-shared-shocks.md)

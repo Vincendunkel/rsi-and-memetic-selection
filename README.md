@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.13*
+*Vincendunkel · 1 January 2027 · Research essay, v0.14*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -87,6 +87,8 @@ flowchart TD
 ```
 
 Independent testing has its own branch in the diagram. A funding decision can favor a method before anyone knows whether it helps an agent make better improvements. That separation creates a useful test of the theory.
+
+Who encounters the same setback also matters. Suppose a project earns successor slots for teaching an exact rule. If every lab experiences the same input shift together, a bad round can shrink an entire lineage at once. A [selection model calibrated to the synthetic trials](research/21-shared-shocks.md) predicts that reusing diagnostic records overtakes simple inheritance at a reversal frequency of 16.53% under shared changes, compared with 21.82% when projects encounter changes independently.
 
 ## 4. A model of selection in one research cycle
 
@@ -192,6 +194,7 @@ python research/stopping.py
 python research/environment.py
 python research/validation.py
 python research/record_value.py
+python research/shared_shocks.py
 ~~~
 
 To regenerate the figures, install Matplotlib and run verify.py, thresholds.py, finite_memory.py and validation.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.

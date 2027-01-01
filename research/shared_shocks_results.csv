@@ -1,0 +1,17 @@
+comparison,quantity,estimate,p025,p975
+inherit_to_reuse,independent,0.218246869,0.179048999,0.256925631
+inherit_to_reuse,shared,0.165304493,0.134657132,0.197409934
+inherit_to_reuse,mix_start,0.144358162,0.117455147,0.172734467
+inherit_to_reuse,mix_end,0.187774897,0.153059025,0.223613520
+inherit_to_reuse,shared_minus_independent,-0.052942376,-0.060672160,-0.044412991
+reuse_to_reverse,independent,0.644668500,0.625188287,0.665325355
+reuse_to_reverse,shared,0.663818030,0.643987893,0.684731847
+reuse_to_reverse,mix_start,0.600383575,0.578478135,0.623786314
+reuse_to_reverse,mix_end,0.723531034,0.705551110,0.741857504
+reuse_to_reverse,shared_minus_independent,0.019149530,0.013704064,0.024696190
+reversal_0.2,independent_reuse_minus_best_fixed,-0.000933838,-0.003003235,0.001031647
+reversal_0.2,shared_reuse_minus_best_fixed,0.002187299,0.000169748,0.004109352
+reversal_0.4666,independent_reuse_minus_best_fixed,0.012710211,0.010903558,0.014510837
+reversal_0.4666,shared_reuse_minus_best_fixed,0.017326558,0.015416036,0.019192019
+reversal_0.65,independent_reuse_minus_best_fixed,-0.000532532,-0.002508621,0.001516800
+reversal_0.65,shared_reuse_minus_best_fixed,0.001412097,-0.000613201,0.003515511
