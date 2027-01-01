@@ -69,6 +69,8 @@ With [a fixed budget after transfer](35-donor-policy.md), the strongest donor ma
 
 Under [the same parallel testing limit](37-archive-budget.md), teams can protect every live success by giving those trials priority and trying archived alternatives in spare slots. At two rounds the six-label success rate rises from 29.37% to 35.76%. Mean actual trials per group rise from 1.48 to 1.76. Total trial cost and time limits answer different questions.
 
+With a [single trial budget across teams](38-trial-allocation.md), an intermediate discovery can reactivate another team. In one two-test decision, an initial chance of 1/4 gives a final chance of 13/24, beating the 1/2 obtained by first taking a 1/3 chance. The population advantage of planning over a strong greedy rule is only 0.00074 percentage points at six labels and four tests.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

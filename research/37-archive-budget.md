@@ -58,4 +58,4 @@ At two rounds, highest first gives the largest average among these four policies
 
 Run **python -B research/archive_budget.py**. The script groups equivalent interfaces as in Chapter 36, enumerates unordered triples and restores their ordered multiplicities. It checks the live and archive endpoints against the previous chapter's separate algorithms, the backlog bound, the per-round capacity and the replay comparison. In cases with no eligible input the recorded first round has zero fresh tests.
 
-[Research notes](README.md) · [Previous](36-network-transfer.md)
+[Research notes](README.md) · [Previous](36-network-transfer.md) · [Next](38-trial-allocation.md)
