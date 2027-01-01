@@ -73,4 +73,4 @@ The exceptions are real but often small in these populations. Geometric weights 
 
 Run **python -B research/donor_policy.py**. The program uses rational arithmetic for the recurrence and weights each two-donor panel by its exact founder count. Through eight labels it checks expected values by enumerating all remaining permutations, relabeling unused high images as arbitrary failure outcomes. The CSV's interior count scans all eligible triples for each possible recipient history length and terminal label. It is a count of configurations, separate from the two-donor population averages.
 
-[Research notes](README.md) · [Previous](34-donor-choice.md)
+[Research notes](README.md) · [Previous](34-donor-choice.md) · [Next](36-network-transfer.md)
