@@ -71,6 +71,10 @@ Under [the same parallel testing limit](37-archive-budget.md), teams can protect
 
 With a [single trial budget across teams](38-trial-allocation.md), an intermediate discovery can reactivate another team. In one two-test decision, an initial chance of 1/4 gives a final chance of 13/24, beating the 1/2 obtained by first taking a 1/3 chance. The population advantage of planning over a strong greedy rule is only 0.00074 percentage points at six labels and four tests.
 
+## If the operation set can grow
+
+[An expanding archive](39-frontier-speed.md) can grow without bound while its long-run rate of discovery is zero. Under a shared uniform success probability that persists until each task is solved, every finite task eventually succeeds almost surely but the mean wait is infinite. Occasionally drawing an independent new approach after failure restores positive speed in this model. The availability of further operations and independent approaches is assumed.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

@@ -72,4 +72,4 @@ Across three to six labels and one to four tests, no initial group strictly requ
 
 Run **python -B research/trial_allocation.py**. The program uses rational arithmetic for the decision recursion and the population weights. The CSV's last column counts initially unsolved ordered starts for which every choice maximizing the immediate chance is strictly inferior under optimal continuation. The study treats the interface model as known. Computing the full decision tree can itself be costly.
 
-[Research notes](README.md) · [Previous](37-archive-budget.md)
+[Research notes](README.md) · [Previous](37-archive-budget.md) · [Next](39-frontier-speed.md)
