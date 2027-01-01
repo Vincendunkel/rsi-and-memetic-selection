@@ -113,4 +113,4 @@ Each row uses 100,000 independent simulated populations per founder arm with a s
 
 If a fixed archive, shared failures or common teachers correlate switching across students, the conditional binomial law may fail. If the switch rate shrinks with population size, the uniform lower bound on the expected minority share disappears. If an observer gets intermediate records, the first round alone contains additional evidence about the founder. Each change requires a new calculation.
 
-[Verification and simulation](scale.py) · [Research notes](README.md) · [Previous](14-funding-memory.md)
+[Verification and simulation](scale.py) · [Research notes](README.md) · [Previous](14-funding-memory.md) · [Next](16-relay-experiment.md)

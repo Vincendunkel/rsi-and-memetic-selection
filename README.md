@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.8*
+*Vincendunkel · 1 January 2027 · Research essay, v0.9*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -12,7 +12,7 @@ Which method gets copied? Which team gets next quarter’s budget? Those are dif
 
 > **Hypothesis.** A method that helps an AI system produce further improvements can spread through training and reuse. If organizations reward the resulting research productivity with more resources, the method gains more opportunities to spread. These two processes can reinforce one another even when no model has a goal of improving itself.
 
-This essay develops that hypothesis and describes how it could fail. The numerical examples are illustrative. The proposed experiments have not been run.
+This essay develops that hypothesis and describes how it could fail. The proposed research-agent experiment has not been run. A [separate synthetic study](research/16-relay-experiment.md) tests how a decision rule travels through two generations of small Boolean classifiers.
 
 ## 1. What would actually have to improve?
 
@@ -50,6 +50,8 @@ A practical test is to randomize which of two equally useful versions a teacher 
 Even if one student carries almost no information about a distant teacher, a whole cohort can retain a detectable signal. [Reconstruction on branching lineages](research/11-reconstruction.md) shows how the number of independent descendants and the errors they share change that conclusion.
 
 With a fixed project budget, agreement between current projects can give a misleading impression of historical memory. In a [64-project example](research/12-finite-memory.md), concentrating teaching in a single project raises agreement while lowering the accuracy of guesses about the original teacher.
+
+In the [synthetic relay study](research/16-relay-experiment.md), a student learned a retry rule and taught a second student using fresh contexts. With 24 examples per transfer, the second student recovered the exact rule in 58.50% of runs. Shuffling the original decisions across examples cut that figure to 0.88%. An arbitrary convention about the order of checks could disappear while the rule survived. The study separates these two channels by design.
 
 ## 3. Who decides what gets another generation?
 
@@ -159,7 +161,7 @@ One way to find out is to interrupt the process. Remove the inherited failure re
 
 The [teacher allocation study](research/13-allocation.md) compares two ways to spend the same budget. It gives a case where the allocation with the lowest mean squared error for a linear predictor differs from the one that most often identifies the founder correctly.
 
-The [mathematical companion](research/ESSAY.md) explains why a method can spread while research ability stalls. The [research notes](research/README.md) give proofs, model assumptions, figures and a proposed experiment. All numerical examples are illustrative. The scripts check calculations using synthetic inputs.
+The [mathematical companion](research/ESSAY.md) explains why a method can spread while research ability stalls. The [research notes](research/README.md) give proofs, model assumptions, figures and a proposed experiment. The scripts check theoretical calculations and reproduce the synthetic learning study.
 
 From the repository root, run the following commands with Python and NumPy installed.
 
@@ -173,6 +175,7 @@ python research/finite_memory.py
 python research/allocation.py
 python research/funding_memory.py
 python research/scale.py
+python research/relay_experiment.py
 ~~~
 
 To regenerate the figures, install Matplotlib and run verify.py, thresholds.py and finite_memory.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
