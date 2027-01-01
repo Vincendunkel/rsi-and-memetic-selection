@@ -74,4 +74,4 @@ Randomize entire five-round populations between the first two schedules in the t
 
 The practical implication is narrow. If the aim is to preserve a convention as a recoverable binary choice, a variance-based funding rule can choose the wrong schedule. A program interested in the quality of the convention should add independent editing tests rather than treating recoverability as a proxy for usefulness.
 
-[Exact optimizer and exhaustive comparisons](allocation.py) · [Research notes](README.md) · [Previous](12-finite-memory.md)
+[Exact optimizer and exhaustive comparisons](allocation.py) · [Research notes](README.md) · [Previous](12-finite-memory.md) · [Next](14-funding-memory.md)
