@@ -69,4 +69,4 @@ A study of research portfolios should record the assignment vector for each task
 
 Run **python -B research/route_lottery.py --plot**. The program checks the equilibrium cost, enumerates all sixteen assignments at each reported horizon, and checks the series for the coordinated mean against a partial sum with a tail bound. The reported speeds are asymptotic. Extremely rare long waits can make a finite study look much faster.
 
-[Research notes](README.md) · [Previous](41-route-incentives.md)
+[Research notes](README.md) · [Previous](41-route-incentives.md) · [Next](43-entry-delay.md)
