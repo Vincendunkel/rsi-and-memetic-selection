@@ -102,4 +102,4 @@ A finite budget can also cap $N_t$. The criterion assumes a growing tree with no
 
 Recovering the founder's variant establishes preserved information under the experimental assumptions. It cannot tell us whether that variant is useful or whether any editor became more capable.
 
-[Exact finite-tree checks](reconstruction.py) · [Research notes](README.md) · [Previous](10-transmission.md)
+[Exact finite-tree checks](reconstruction.py) · [Research notes](README.md) · [Previous](10-transmission.md) · [Next](12-finite-memory.md)

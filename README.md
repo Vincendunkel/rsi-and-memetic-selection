@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.4*
+*Vincendunkel · 1 January 2027 · Research essay, v0.5*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -48,6 +48,8 @@ The gap between these findings and the hypothesis is substantial. A preference f
 A practical test is to randomize which of two equally useful versions a teacher demonstrates. One checks data conditions first and the other checks execution conditions first. Later, test both the student's decision to retry and the order of the checks on unfamiliar tasks. A change in adoption and a change in execution order answer different questions. [The transmission study](research/10-transmission.md) derives what can be learned from each and tests whether the signal reaches a second generation.
 
 Even if one student carries almost no information about a distant teacher, a whole cohort can retain a detectable signal. [Reconstruction on branching lineages](research/11-reconstruction.md) shows how the number of independent descendants and the errors they share change that conclusion.
+
+With a fixed project budget, agreement between current projects can give a misleading impression of historical memory. In a [64-project example](research/12-finite-memory.md), concentrating teaching in a single project raises agreement while lowering the accuracy of guesses about the original teacher.
 
 ## 3. Who decides what gets another generation?
 
@@ -161,8 +163,9 @@ python research/thresholds.py
 python research/feedback.py
 python research/transmission.py
 python research/reconstruction.py
+python research/finite_memory.py
 ~~~
 
-To regenerate the two figures, install Matplotlib and run the first two scripts with --plot. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
+To regenerate the figures, install Matplotlib and run verify.py, thresholds.py and finite_memory.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
 
 *Discussion welcome. Which research routines have you seen spread even as their users became worse at improving unfamiliar systems?*
