@@ -82,4 +82,4 @@ The same covariance holds for their failure indicators. At $a=1$ the shared valu
 
 Run **python -B research/route_diversity.py**. The script integrates the finite failure probabilities as rational numbers. It expands each factor as the average of powers of $1-Q$ and checks the first four rounds against a separate expansion in powers of $Q$. The long-run speed column reports the theorem's classification. No finite observation window establishes an infinite mean.
 
-[Research notes](README.md) · [Previous](39-frontier-speed.md)
+[Research notes](README.md) · [Previous](39-frontier-speed.md) · [Next](41-route-incentives.md)

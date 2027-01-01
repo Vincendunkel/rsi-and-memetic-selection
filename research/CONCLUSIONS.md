@@ -77,6 +77,8 @@ With a [single trial budget across teams](38-trial-allocation.md), an intermedia
 
 [Route diversity](40-route-diversity.md) can restore positive speed without adding teams when different approaches face independent obstacles. With four teams on separate routes and uniform prerequisite and route factors, the probability of no success in 32 rounds is 1.72% under a common prerequisite and 0.024% under private prerequisites. Each team has the same marginal success law in both models. The shared case has zero long-run speed and the private case has positive speed.
 
+[Prize competition](41-route-incentives.md) can eliminate independent routes. In a four-lab example the first departure raises expected private winnings by 6.04% of the prize and group success by 7.5 percentage points. At a cost of 7%, all labs prefer the incumbent and long-run discovery speed is zero. For six or more labs, the immediate private premium exceeds the first-round group benefit under this prize rule.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.
