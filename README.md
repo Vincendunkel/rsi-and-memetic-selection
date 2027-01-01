@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.7*
+*Vincendunkel · 1 January 2027 · Research essay, v0.8*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -108,6 +108,8 @@ Horizontal diffusion adds another complication. If a fraction $h$ of the remaini
 
 A funding rule can also make the history of a method harder to recover. In a [32-project model](research/14-funding-memory.md), giving one variant four times as many teaching opportunities raises its average share from 50% to 86% after five rounds. The best observer of the final cohort becomes less able to identify the founding variant. Accuracy falls from 90% to 57% even though each individual transmission has exactly the same error rate.
 
+A larger population can compensate for this loss of information, but the cost depends on the number of generations. In the [strong-selection limit](research/15-scale.md), after three rounds, doubling the teaching advantage requires roughly sixteen times as many projects to maintain the same intermediate accuracy. The finite examples show where that approximation is unreliable.
+
 ## 5. How strong is the evidence for recursion?
 
 In a 2026 preprint, [Srikanth and colleagues](https://arxiv.org/abs/2609.26457) describe AIDE², a research agent that proposed and evaluated changes to its own code. They report seven successive improvements during an eight-day run, with gains on four held-out benchmarks. This is evidence that a system can sustain multiple rounds of useful self-modification under experimental conditions.
@@ -170,6 +172,7 @@ python research/reconstruction.py
 python research/finite_memory.py
 python research/allocation.py
 python research/funding_memory.py
+python research/scale.py
 ~~~
 
 To regenerate the figures, install Matplotlib and run verify.py, thresholds.py and finite_memory.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.

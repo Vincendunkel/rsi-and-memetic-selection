@@ -24,6 +24,7 @@ All numerical examples use hypothetical parameters. The scripts check calculatio
 | What changes under a fixed project budget? | [12. Consensus and memory in finite populations](12-finite-memory.md) |
 | When should scarce teacher slots be used? | [13. Budget allocation and the two-teacher result](13-allocation.md) |
 | Can a funding rule erase evidence of ancestry? | [14. Selection and founder memory](14-funding-memory.md) |
+| How many projects offset stronger funding bias? | [15. A scaling law for founder classification](15-scale.md) |
 
 ## Three different thresholds
 
@@ -50,6 +51,7 @@ python reconstruction.py
 python finite_memory.py
 python allocation.py
 python funding_memory.py
+python scale.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -60,5 +62,6 @@ python funding_memory.py
 - [finite_memory.py](finite_memory.py) checks 840 small finite-population cases using exact fractions and computes the 64-project example.
 - [allocation.py](allocation.py) compares the optimizer with 2,934 schedules across 132 budget cases and evaluates all ten allocations in Chapter 13.
 - [funding_memory.py](funding_memory.py) checks the selection contrast against matrix powers, tests finite populations and computes the 32-project funding comparison.
+- [scale.py](scale.py) compares two finite-state calculations, verifies the leading constants and simulates founder classification at increasing population sizes.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

@@ -97,4 +97,4 @@ Randomize the founder and which variant earns extra slots independently. Include
 
 If the rewarded variant rises while the randomized founder contrast falls, behavior increasingly reflects the current institution. Measure conditional parent-to-child switching directly to check whether the funding policy also changed $e$. A neutral founder marker, measured separately from the rewarded behavior, can test whether the rest of a lineage survives the behavioral change. An independent editing evaluation is still required before claiming an improvement in research ability.
 
-[Calculation and exact checks](funding_memory.py) · [Research notes](README.md) · [Previous](13-allocation.md)
+[Calculation and exact checks](funding_memory.py) · [Research notes](README.md) · [Previous](13-allocation.md) · [Next](15-scale.md)
