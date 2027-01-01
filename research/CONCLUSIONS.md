@@ -109,6 +109,8 @@ The [two stable regimes](54-feedback-region.md) also occur without centering the
 
 A [perfectly inherited copying policy](57-rate-selection.md) that reduces switching between rules can spread at any stationary mixture where the two rules have unequal completion probabilities. This can reinforce either convention. With 20% turnover, halving the switching rate from 100 to 50 per million starts buys only 11 to 48 extra successor opportunities per million across three stationary mixtures. A small direct cost can change the outcome.
 
+In [synchronized generations with changing priorities](58-periodic-rates.md), every balanced periodic schedule favors some switching over perfect copying. Two cycles with six changes in twelve generations select different rates. One peaks at 50% and the other has an interior optimum near 31.1% on a grid when the favored rule pays twice as much. The order of priorities matters even when their frequencies and number of changes agree.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

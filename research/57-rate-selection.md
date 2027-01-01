@@ -50,4 +50,4 @@ A copying check costing 20 opportunities per million reverses the result on the 
 
 The comparison holds the resident at its stationary state, even on an unstable branch. It cannot predict fixation, which branch a changing population follows, or whether reducing variation helps solve new tasks. The claim also depends on the policy staying linked to its descendants.
 
-[Research notes](README.md) · [Previous](56-near-symmetry.md)
+[Research notes](README.md) · [Previous](56-near-symmetry.md) · [Next](58-periodic-rates.md)
