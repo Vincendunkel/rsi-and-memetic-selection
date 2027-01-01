@@ -85,4 +85,4 @@ python -B research/preservation.py --write
 
 Each CSV row records a policy and round. Counts of improvements and declines compare against greedy from the same starting configuration at that round. The script verifies strict ascent, capacity, the retained operation, all first-round matched strata and termination for every starting state.
 
-[Research notes](README.md) · [Previous](24-editors.md)
+[Research notes](README.md) · [Previous](24-editors.md) · [Next](26-counterfactual.md)
