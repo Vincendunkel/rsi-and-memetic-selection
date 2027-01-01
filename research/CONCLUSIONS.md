@@ -67,6 +67,8 @@ With [a fixed budget after transfer](35-donor-policy.md), the strongest donor ma
 
 [Communication links](36-network-transfer.md) can help or prevent discovery when each team immediately adopts its best offer. Among initially unsolved three-team groups with six labels, 33.57% reach the optimum on a ring and 30.88% under full communication. Preserving alternatives in a shared archive raises the figure to 36.99% with extra storage and testing permissions.
 
+Under [the same parallel testing limit](37-archive-budget.md), teams can protect every live success by giving those trials priority and trying archived alternatives in spare slots. At two rounds the six-label success rate rises from 29.37% to 35.76%. Mean actual trials per group rise from 1.48 to 1.76. Total trial cost and time limits answer different questions.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

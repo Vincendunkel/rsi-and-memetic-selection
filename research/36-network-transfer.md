@@ -59,4 +59,4 @@ The difference is experimentally testable. Keep the teams and interfaces fixed a
 
 Run **python -B research/network_transfer.py**. Each team is grouped by its stalled label and the vector of improving proposals at or below that label. Larger inputs cannot be tested in either protocol. Replacing a failed proposal by the current label leaves the update unchanged. The program weights all triples by their exact founder multiplicities and checks the archive bound on each. Through four labels it also compares the entire joint outcome distribution with a calculation retaining the full permutations.
 
-[Research notes](README.md) · [Previous](35-donor-policy.md)
+[Research notes](README.md) · [Previous](35-donor-policy.md) · [Next](37-archive-budget.md)
