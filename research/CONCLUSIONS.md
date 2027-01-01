@@ -103,7 +103,7 @@ A [feedback model](53-procedure-feedback.md) lets completed projects leave start
 
 The [two stable regimes](54-feedback-region.md) also occur without centering the model on an existing equilibrium. Suppose setup delays fall from 5% to 2% with reuse. For handoff probabilities from 10% through 30%, either pure institution can resist rare entry and the interior stationary state is unstable. The current adoption share alone does not determine the effect of a temporary policy change.
 
-[Symmetric changes during copying](55-institution-mutation.md) can remove stationary regimes. With 20% turnover and a fresh approach at every handoff, the model changes from three stationary mixtures to one near 308 changes per million new groups. At 400 per million, coordinated groups account for only 11.50% of completions. The calculation classifies stationary solutions, leaving transition times open.
+[Symmetric changes during copying](55-institution-mutation.md) can remove stationary regimes. With 20% turnover and a fresh approach at every handoff, the model changes from three stationary mixtures to one near 308 changes per million new groups. At 400 per million, coordinated groups account for only 11.50% of completions. In a [deliberately tuned near-symmetric example](56-near-symmetry.md), the number of solutions goes from three to one, back to three and finally to one. All three changes occur within less than a billionth in copying probability. These counts leave transition times open.
 
 ## What would change the central conclusion?
 

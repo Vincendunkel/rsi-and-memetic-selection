@@ -79,4 +79,4 @@ The root count alone does not establish convergence to the remaining solution af
 
 Run **python -B research/institution_mutation.py**. The program obtains the completion probabilities from the bounded transform sums, minimizes the reciprocal curve by bisection on its derivative, checks the stationary equation for each numerical root, and verifies the count immediately above and below each reported collision.
 
-[Research notes](README.md) · [Previous](54-feedback-region.md)
+[Research notes](README.md) · [Previous](54-feedback-region.md) · [Next](56-near-symmetry.md)
