@@ -73,4 +73,4 @@ Setup time and money have different units here. The institution targets elapsed 
 
 Run **python -B research/challenge_timing.py**. The script checks the threshold formula and ties using rational arithmetic, compares the chosen dates with direct payoff maximization on a cost grid and verifies the two-endpoint incentive bound.
 
-[Research notes](README.md) · [Previous](44-deadline-tails.md)
+[Research notes](README.md) · [Previous](44-deadline-tails.md) · [Next](46-effort-contract.md)

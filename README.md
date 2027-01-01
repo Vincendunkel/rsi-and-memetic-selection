@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.39*
+*Vincendunkel · 1 January 2027 · Research essay, v0.40*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -122,7 +122,7 @@ Competition can reward a lab for leaving a crowded research method. In a [four-l
 
 Even when half the labs explore on average, the way they coordinate matters. In [two equilibria of the same game](research/42-route-lottery.md), assigning exactly two independent entrants keeps discovery moving. Independent coin flips occasionally put every lab on one route. If they cannot switch, those rare tasks eventually consume almost all research time under the model's assumptions.
 
-An institution can [open a second route after repeated failures](research/43-entry-delay.md). To evaluate such a policy, record [planned deadlines as well as actual switches](research/44-deadline-tails.md). Most tasks finish before a late deadline becomes visible. The [incentives to launch a challenge](research/45-challenge-timing.md) can also change which delays arise in the first place.
+An institution can [open a second route after repeated failures](research/43-entry-delay.md). To evaluate such a policy, record [planned deadlines as well as actual switches](research/44-deadline-tails.md). Most tasks finish before a late deadline becomes visible. The [incentives to launch a challenge](research/45-challenge-timing.md) can also change which delays arise in the first place. If the challenger can [quietly skip tests](research/46-effort-contract.md), a bonus for launching after failure may reward low effort early in the task.
 
 ## 4. A model of selection in one research cycle
 
