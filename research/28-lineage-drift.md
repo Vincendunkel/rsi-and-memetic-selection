@@ -106,4 +106,4 @@ python -B research/lineage_drift.py --write
 
 The CSV counts actual reversed edges separately from routed units and the number of unit moves in the constructed flow. The program checks termination, successive marginal consistency, the five-branch edge counts and the three one-action formulas for acceptance and mean rank changes. All count and balance checks use integers or exact fractions.
 
-[Research notes](README.md) · [Previous](27-menu-drift.md)
+[Research notes](README.md) · [Previous](27-menu-drift.md) · [Next](29-two-holes.md)
