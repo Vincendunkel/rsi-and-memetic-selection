@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.20*
+*Vincendunkel · 1 January 2027 · Research essay, v0.21*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -140,7 +140,7 @@ The distinction is consequential. A lab may finance a cheaper editor because it 
 
 There is a sharper prediction here. Suppose a better experiment-selection procedure helps an agent discover an even better procedure for selecting experiments. If the new procedure transfers to the next agent, both the **method** and the **capacity to revise it** can persist. But if each lab must reconstruct the procedure from scratch, more funding may simply buy more parallel attempts at the same problem. Tracking which specific revisions survive across rounds can distinguish these histories.
 
-A [small program experiment](research/24-editors.md) illustrates how a self-edit can remove the very operation that made it possible. Across 14,400 editor and interface combinations, average repair success rose from 50.00% to 61.85%. Yet the average improvement these programs delivered to a common set of target editors fell from 11.85 to 11.68 percentage points. The program family is deliberately small enough to test every case.
+A [small program experiment](research/24-editors.md) illustrates how a self-edit can remove the very operation that made it possible. Across 14,400 editor and interface combinations, average repair success rose from 50.00% to 61.85%. Yet the average improvement these programs delivered to a common set of target editors fell from 11.85 to 11.68 percentage points. A [one-step theorem](research/27-menu-drift.md) extends the average decline to any finite repertoire size under the same uniform random interface and greedy replacement assumptions.
 
 Would the earlier editor have made the next improvement anyway? Giving the old and new versions [copies of the same revised target](research/26-counterfactual.md) revealed an advantage of 1.78 percentage points for the new editor. On targets distinct from both versions, it did slightly worse. Following only the success stories reversed the latter comparison.
 

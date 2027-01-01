@@ -51,6 +51,8 @@ In a [finite editing experiment](24-editors.md), keeping a successful revision i
 
 The [old-versus-new actor comparison](26-counterfactual.md) found that a revised editor could be better at its own next step while doing slightly worse on other targets. At the same three-proposal budget the mean advantage on a copy of the revised editor was +1.782 percentage points. On targets different from both versions the contrast was −0.222 points. Restricting the sample to successful second rounds changed that latter estimate to +0.200 points.
 
+A [one-step theorem](27-menu-drift.md) explains the average decline for any finite repertoire smaller than the available action set. It requires uniform random mappings, independent uniform source and target editors, strictly ordered branch values and greedy replacement. Useful menus enable more self-edits, which also exposes them more often to losing a useful operation. Those assumptions can fail after the first step.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

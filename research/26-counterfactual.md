@@ -98,4 +98,4 @@ python -B research/counterfactual.py --write
 
 The CSV uses probability units, so multiply gains by 100 for percentage points. The script checks the two menu differences and independently sums the disjoint target panel. The source of variation is the complete set of finite configurations with uniform weights. No sampling confidence intervals or extrapolation to real research agents are implied.
 
-[Research notes](README.md) · [Previous](25-preservation.md)
+[Research notes](README.md) · [Previous](25-preservation.md) · [Next](27-menu-drift.md)
