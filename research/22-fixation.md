@@ -103,4 +103,4 @@ python -B research/fixation.py --write
 
 The probabilities use numerical linear algebra with fixed estimated weights. They do not incorporate uncertainty in the Boolean experiments. A real allocator may observe a handful of noisy outcomes, allow failed strategies to reappear, or cap the number of slots per team. In particular, if every project is judged on just one trial, a generation with no successes needs an explicit fallback rule. That rule affects selection and cannot be inferred from mean success rates alone.
 
-[Research notes](README.md) · [Previous](21-shared-shocks.md)
+[Research notes](README.md) · [Previous](21-shared-shocks.md) · [Next](23-noisy-funding.md)

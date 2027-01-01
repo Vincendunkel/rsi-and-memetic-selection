@@ -4,7 +4,7 @@
 
 A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
 
-Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. Chapters 21–22 apply selection models to the Chapter 19 outcomes. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
+Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–20 report paired learning experiments with small Boolean classifiers. Chapters 21–23 apply selection models to the Chapter 19 outcomes. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
 ## Reading guide
 
@@ -32,6 +32,7 @@ Chapters 1–15 develop mathematical models with illustrative parameters. Chapte
 | Does the diagnostic itself carry more useful information? | [20. Matched record counts and acquisition costs](20-record-value.md) |
 | Does synchronized environmental change alter selection? | [21. Shared shocks and mixed teaching policies](21-shared-shocks.md) |
 | Will a rare policy survive finite funding rounds? | [22. Fixation, drift and initial representation](22-fixation.md) |
+| How does selection change when funders see few trials? | [23. Noisy scores and empty-round rules](23-noisy-funding.md) |
 
 ## Three different thresholds
 
@@ -66,6 +67,7 @@ python validation.py
 python record_value.py
 python shared_shocks.py
 python fixation.py
+python noisy_funding.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -84,5 +86,6 @@ python fixation.py
 - [record_value.py](record_value.py) crosses the choice of diagnostic with the transmitted example in 24,576 paired blocks. See the [record comparisons](record_value_results.csv).
 - [shared_shocks.py](shared_shocks.py) recomputes the Chapter 19 outcomes and bootstraps the [selection thresholds](shared_shocks_results.csv) using 4,000 paired samples.
 - [fixation.py](fixation.py) solves finite selection chains and checks [19 fixation thresholds](fixation_results.csv) against the expected visits to intermediate states.
+- [noisy_funding.py](noisy_funding.py) computes [78 finite funding cases](noisy_funding_results.csv) and checks the conditional drift by independent quadrature.
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).
