@@ -83,4 +83,4 @@ The first command prints the table and paired diagnostics. The second also regen
 
 Several task features differ from Chapter 16, including context frequencies, replacement and the loss used for reporting. Only within-study contrasts isolate the order intervention. No result here measures a change in the ability to design better research methods.
 
-[Research notes](README.md) · [Previous](16-relay-experiment.md)
+[Research notes](README.md) · [Previous](16-relay-experiment.md) · [Next](18-environment.md)

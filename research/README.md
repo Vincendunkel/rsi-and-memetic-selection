@@ -4,7 +4,7 @@
 
 A lab can copy a procedure for recording failed experiments without inheriting any records. It can preserve the records without improving the procedure. It can even improve the procedure once without making future revisions easier. These notes distinguish the transmission of a method, the preservation of accumulated results and the production of further improvements.
 
-Chapters 1–15 develop mathematical models with illustrative parameters. [Chapter 16](16-relay-experiment.md) and [Chapter 17](17-stopping.md) report paired learning experiments with small Boolean classifiers. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
+Chapters 1–15 develop mathematical models with illustrative parameters. Chapters 16–18 report paired learning experiments with small Boolean classifiers. The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
 ## Reading guide
 
@@ -27,6 +27,7 @@ Chapters 1–15 develop mathematical models with illustrative parameters. [Chapt
 | How many projects offset stronger funding bias? | [15. A scaling law for founder classification](15-scale.md) |
 | Can a learner recover the rule but lose its order? | [16. A two-generation Boolean learning experiment](16-relay-experiment.md) |
 | When does the order of checks become useful? | [17. Early stopping and teaching budgets](17-stopping.md) |
+| When should a student abandon an inherited order? | [18. Environmental change and the cost of local evidence](18-environment.md) |
 
 ## Three different thresholds
 
@@ -56,6 +57,7 @@ python funding_memory.py
 python scale.py
 python relay_experiment.py
 python stopping.py
+python environment.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -69,5 +71,6 @@ python stopping.py
 - [scale.py](scale.py) compares two finite-state calculations, verifies the leading constants and simulates founder classification at increasing population sizes.
 - [relay_experiment.py](relay_experiment.py) trains small truth-table classifiers under four paired conditions. The [aggregate CSV](relay_results.csv) records 24 condition summaries.
 - [stopping.py](stopping.py) compares four teaching schedules and fixed-count controls in 4,096 paired populations. See the [query-budget results](stopping_results.csv).
+- [environment.py](environment.py) runs 8,192 paired blocks under stable and reversed input frequencies. See the [policy comparisons](environment_results.csv).
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).
