@@ -2,7 +2,7 @@
 
 **Competition can spread a research procedure without any agent wanting to improve itself. Whether that procedure makes future improvements easier is a separate, measurable question.** The models give conditions for these processes to reinforce one another. The experiments so far test the transmission of simple rules. They do not establish autonomous recursive improvement in AI research.
 
-[Main essay](../README.md) · [All 23 chapters](README.md) · [Reproduction script](../reproduce.py)
+[Main essay](../README.md) · [All research chapters](README.md) · [Reproduction script](../reproduce.py)
 
 ## What a rise in adoption tells us
 
@@ -45,6 +45,10 @@ These are paired synthetic studies of Boolean classifiers. The endpoint is exact
 
 The last three chapters use the learner results as inputs to hypothetical funding rules. Shared changes across labs favor policies that avoid severe losses in bad rounds. A small population can still lose a policy with a long-run growth advantage. If funders see one trial per project, even the direction of selection can differ from the prediction using underlying success rates. The fallback after everyone fails can favor an incumbent even when both policies are equally good. [Shared shocks](21-shared-shocks.md) · [Finite populations](22-fixation.md) · [Noisy evaluation](23-noisy-funding.md)
 
+## What happened when a program edited its own operations?
+
+In a [finite editing experiment](24-editors.md), keeping a successful revision increased ordinary repair performance. Across all 14,400 starting configurations, including unchanged editors, average repair success rose from 50.00% to 61.85%. The average improvement these programs delivered to other editors fell slightly, from 11.85 to 11.68 percentage points. The software tested a fixed repertoire of changes with an exact evaluator.
+
 ## What would change the central conclusion?
 
-The outstanding test is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.
+The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

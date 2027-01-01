@@ -101,4 +101,4 @@ The solver sums the joint count probabilities, verifies row sums, and checks the
 
 A direct experiment would randomize the fallback independently of the evaluation budget. Measure both the empty-round frequency and the concentration of teaching opportunities after nonempty rounds. Include equal-payoff arms. If projects share test cases, their outcomes can remain correlated conditional on the environment. That would violate the independent count model and should be tested before using these thresholds.
 
-[Research notes](README.md) · [Previous](22-fixation.md)
+[Research notes](README.md) · [Previous](22-fixation.md) · [Next](24-editors.md)
