@@ -82,4 +82,4 @@ The CSV reports unconditional proportions. In generation two, exact_both and exa
 
 The main limitation is structural. The correct hypothesis class is supplied, the representation is fixed, and the learner has no incentive to innovate. Strong transfer here shows that a regularity in paired examples survives a relay under these conditions. It cannot establish recursive self-improvement.
 
-[Research notes](README.md) · [Previous](15-scale.md)
+[Research notes](README.md) · [Previous](15-scale.md) · [Next](17-stopping.md)

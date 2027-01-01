@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.9*
+*Vincendunkel · 1 January 2027 · Research essay, v0.10*
 
 [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -52,6 +52,8 @@ Even if one student carries almost no information about a distant teacher, a who
 With a fixed project budget, agreement between current projects can give a misleading impression of historical memory. In a [64-project example](research/12-finite-memory.md), concentrating teaching in a single project raises agreement while lowering the accuracy of guesses about the original teacher.
 
 In the [synthetic relay study](research/16-relay-experiment.md), a student learned a retry rule and taught a second student using fresh contexts. With 24 examples per transfer, the second student recovered the exact rule in 58.50% of runs. Shuffling the original decisions across examples cut that figure to 0.88%. An arbitrary convention about the order of checks could disappear while the rule survived. The study separates these two channels by design.
+
+The same convention can matter when the teacher can stop early. In a [follow-up with a query budget](research/17-stopping.md), changing the inspection order changed how many examples fit. Exact recovery after two transfers rose from 9.86% to 21.95%. When both orders had to deliver the same number of examples, every pair of fitted programs agreed.
 
 ## 3. Who decides what gets another generation?
 
@@ -176,6 +178,7 @@ python research/allocation.py
 python research/funding_memory.py
 python research/scale.py
 python research/relay_experiment.py
+python research/stopping.py
 ~~~
 
 To regenerate the figures, install Matplotlib and run verify.py, thresholds.py and finite_memory.py with --plot from the research directory. The calculations were checked with Python 3.14, NumPy 2.5.4 and Matplotlib 3.11.2.
