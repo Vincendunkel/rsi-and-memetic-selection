@@ -2,7 +2,7 @@
 
 **A hypothesis about how AI research methods spread and how economic competition shapes which ones survive**
 
-*Vincendunkel · 1 January 2027 · Research essay, v0.47*
+*Vincendunkel · 1 January 2027 · Research essay, v0.48*
 
 [Conclusions so far](research/CONCLUSIONS.md) · [Mathematical companion](research/ESSAY.md) · [Research notes](research/README.md) · [Reproduce the calculations](#reproduce-the-calculations) · [Original essay](https://github.com/Vincendunkel/rsi-and-memetic-selection/blob/8927c1fd58b0ead5b3a4a0945d488e22ea258bd3/README.md)
 
@@ -134,7 +134,7 @@ In one example the [mixed population returns toward equilibrium](research/51-ins
 
 ### Can a method change how it is selected?
 
-Suppose successful teams leave instructions that reduce the time required to start the next project. Faster starts lead to earlier completions, which win more funding and produce more instructions. In a [model of reusable procedures](research/53-procedure-feedback.md), this feedback can make either of two institutions resistant to a small number of entrants. Testing the mechanism would require tracking who used the records and how much setup time they saved.
+Suppose successful teams leave instructions that reduce the time required to start the next project. Faster starts lead to earlier completions, which win more funding and produce more instructions. In a [model of reusable procedures](research/53-procedure-feedback.md), this feedback can make either of two institutions resistant to a small number of entrants. A [second calculation](research/54-feedback-region.md) proves this across a range of turnover rates when the setup delay probability falls from 5% to 2%. Testing the mechanism would require tracking who used the records and how much setup time they saved.
 
 ## 4. A model of selection in one research cycle
 

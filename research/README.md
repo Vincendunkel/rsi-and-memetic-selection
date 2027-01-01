@@ -18,7 +18,7 @@ A lab can copy a procedure for recording failed experiments without inheriting a
 | How fast can an expanding archive grow? | 39–40. [Waiting times](39-frontier-speed.md) and [independent routes](40-route-diversity.md) |
 | Which routes survive competition? | 41–46. [Incentives](41-route-incentives.md), [coordination](42-route-lottery.md), [entry timing](43-entry-delay.md), [delay tails](44-deadline-tails.md), [launch payments](45-challenge-timing.md) and [hidden effort](46-effort-contract.md) |
 | How do institutions reproduce? | 47–52. [Growth](47-institution-growth.md), [fixed capacity](48-project-turnover.md), [mandatory tasks](49-mandatory-tasks.md), [mixed institutions](50-institution-mix.md), [stability](51-institution-stability.md) and [finite populations](52-finite-institutions.md) |
-| Can research methods shape their own selection? | 53. [Reusable procedures](53-procedure-feedback.md) |
+| Can research methods shape their own selection? | 53–54. [Reusable procedures](53-procedure-feedback.md) and [two stable regimes](54-feedback-region.md) |
 
 The proposed research-agent experiment and independent replications of the empirical studies in the essay remain open.
 
@@ -79,6 +79,7 @@ The proposed research-agent experiment and independent replications of the empir
 | Does the mixed state recover from a disturbance? | [51. Stability with overlapping projects](51-institution-stability.md) |
 | How long can both rules survive in finite populations? | [52. Random loss of institutions](52-finite-institutions.md) |
 | Can a procedure change its own selection conditions? | [53. Reusable procedures and feedback](53-procedure-feedback.md) |
+| Does lock-in require a carefully centered example? | [54. A range with two stable institutions](54-feedback-region.md) |
 
 ## Three different thresholds
 
@@ -144,6 +145,7 @@ python institution_mix.py
 python institution_stability.py
 python finite_institutions.py
 python procedure_feedback.py
+python feedback_region.py
 ~~~
 
 - [verify.py](verify.py) checks the adoption recursion, contact threshold, interaction example, ancestral gains and 1,000 development scenarios. It also computes finite-population survival probabilities.
@@ -193,5 +195,6 @@ python procedure_feedback.py
 - [institution_stability.py](institution_stability.py) bounds the feedback delay using [cohort responses](institution_stability_results.csv) and a geometric tail.
 - [finite_institutions.py](finite_institutions.py) reports [finite-population survival and fixation counts](finite_institutions_results.csv) for two initializations.
 - [procedure_feedback.py](procedure_feedback.py) checks [feedback slopes and boundary invasion signs](procedure_feedback_results.csv) for reusable startup records.
+- [feedback_region.py](feedback_region.py) checks the bounds for two locally stable regimes and reports [twenty stationary mixtures](feedback_region_results.csv).
 
 Theoretical background includes [Feldman and Cavalli-Sforza on cultural transmission](https://doi.org/10.1080/03014467500000791) and [Frank on the Price equation](https://doi.org/10.1111/j.1420-9101.2012.02498.x).

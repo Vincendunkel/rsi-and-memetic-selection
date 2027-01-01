@@ -101,6 +101,8 @@ When institutions [inherit one another’s unresolved approaches](50-institution
 
 A [feedback model](53-procedure-feedback.md) lets completed projects leave startup procedures that reduce the next group's setup delay. A change of 0.01 percentage points in setup probability across the full adoption range destabilizes the previous near-neutral example and makes both pure rules locally stable. This is a sensitivity calculation for an assumed feedback mechanism.
 
+The [two stable regimes](54-feedback-region.md) also occur without centering the model on an existing equilibrium. Suppose setup delays fall from 5% to 2% with reuse. For handoff probabilities from 10% through 30%, either pure institution can resist rare entry and the interior stationary state is unstable. The current adoption share alone does not determine the effect of a temporary policy change.
+
 ## What would change the central conclusion?
 
 The outstanding test in real research systems is whether a revision made by an editor improves its ability to produce *other improved editors*, at equal total cost. Track the revision into a new generation, withdraw outside updates, and remove the procedure, the accumulated records and the permission to revise in separate arms. A persistent advantage on common unseen targets that disappears when the responsible revision is removed would strengthen the recursive interpretation. A change explained entirely by more examples, extra funding or replacement of weaker projects would leave the evidence at the level of transmission and selection.

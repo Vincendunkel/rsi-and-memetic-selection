@@ -93,4 +93,4 @@ Run **python -B research/procedure_feedback.py**. The script checks baseline slo
 
 A direct empirical test would randomly give some new groups access to reusable startup records, measure the effect on setup time separately from task difficulty, and check whether earlier completions feed into future assignments. A correlation between adoption and speed alone cannot establish that records caused the feedback.
 
-[Research notes](README.md) · [Previous](52-finite-institutions.md)
+[Research notes](README.md) · [Previous](52-finite-institutions.md) · [Next](54-feedback-region.md)
